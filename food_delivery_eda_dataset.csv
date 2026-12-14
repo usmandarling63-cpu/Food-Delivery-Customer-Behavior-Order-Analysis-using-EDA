@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Order_Date,City,Restaurant,Category,Quantity,Order_Value,Delivery_Time,Rating,Payment_Mode
+ORD0086,CUST0252,2025-01-01,Delhi,Paradise,North Indian,3,444.69,38,5.0,Credit Card
+ORD0259,CUST0124,2025-01-01,Hyderabad,Mehfil,South Indian,4,601.16,37,3.1,UPI
+ORD0123,CUST0201,2025-01-01,Delhi,Bawarchi,Biryani,5,183.87,38,4.5,UPI
+ORD0384,CUST0161,2025-01-02,Hyderabad,Subway,Pizza,3,415.74,49,4.3,UPI
+ORD0918,CUST0008,2025-01-02,Chennai,Pizza Hut,Pizza,3,317.37,57,4.5,Credit Card
+ORD0672,CUST0230,2025-01-03,Hyderabad,Dominos,Biryani,3,489.92,38,3.9,Debit Card
+ORD0613,CUST0279,2025-01-03,Delhi,Burger King,Burger,5,326.41,25,4.9,Debit Card
+ORD0959,CUST0107,2025-01-03,Pune,Paradise,North Indian,2,178.29,46,3.6,UPI
+ORD0063,CUST0264,2025-01-04,Mumbai,Bawarchi,Biryani,1,170.74,50,4.3,Credit Card
+ORD0818,CUST0105,2025-01-04,Pune,Mehfil,Chinese,3,75.89,40,3.7,Debit Card
+ORD0423,CUST0321,2025-01-04,Hyderabad,Paradise,North Indian,3,146.39,31,4.7,Credit Card
+ORD0043,CUST0320,2025-01-04,Mumbai,Dominos,North Indian,1,158.59,25,3.9,Credit Card
+ORD0581,CUST0264,2025-01-04,Mumbai,Behrouz Biryani,Biryani,4,284.86,27,3.2,UPI
+ORD0656,CUST0186,2025-01-05,Hyderabad,Dominos,Biryani,1,523.27,20,3.0,Cash
+ORD0186,CUST0128,2025-01-05,Bengaluru,Dominos,South Indian,1,493.65,17,4.3,UPI
+ORD0139,CUST0257,2025-01-05,Pune,Paradise,Chinese,1,270.76,15,4.3,UPI
+ORD0059,CUST0386,2025-01-06,Hyderabad,Dominos,Desserts,2,191.06,27,4.1,Credit Card
+ORD0029,CUST0253,2025-01-06,Delhi,Paradise,Burger,2,468.38,31,2.9,Credit Card
+ORD0557,CUST0163,2025-01-07,Bengaluru,Mehfil,Biryani,3,755.49,30,5.0,UPI
+ORD0954,CUST0121,2025-01-07,Hyderabad,Subway,Burger,5,268.14,27,4.1,UPI
+ORD0745,CUST0047,2025-01-07,Hyderabad,KFC,Desserts,5,241.08,26,3.5,UPI
+ORD0372,CUST0233,2025-01-07,Chennai,Dominos,Desserts,1,175.67,21,3.7,Wallet
+ORD0809,CUST0341,2025-01-07,Bengaluru,Subway,Desserts,5,160.68,38,4.4,Credit Card
+ORD0859,CUST0389,2025-01-08,Delhi,Pizza Hut,North Indian,1,356.24,21,4.8,UPI
+ORD0345,CUST0365,2025-01-08,Delhi,Bawarchi,South Indian,4,253.08,33,3.9,Credit Card
+ORD0692,CUST0217,2025-01-09,Delhi,Bawarchi,Desserts,2,393.28,35,3.6,UPI
+ORD0662,CUST0215,2025-01-09,Hyderabad,Behrouz Biryani,Desserts,2,257.97,27,3.8,Credit Card
+ORD0878,CUST0098,2025-01-09,Hyderabad,Burger King,North Indian,4,340.04,22,3.1,UPI
+ORD0414,CUST0355,2025-01-09,Pune,KFC,Biryani,1,553.86,29,4.6,Wallet
+ORD0938,CUST0022,2025-01-09,Hyderabad,Mehfil,South Indian,5,152.2,28,3.3,UPI
+ORD0098,CUST0188,2025-01-10,Mumbai,Mehfil,Burger,5,217.69,45,3.8,UPI
+ORD0185,CUST0331,2025-01-10,Bengaluru,Behrouz Biryani,Burger,5,442.07,22,4.0,UPI
+ORD0896,CUST0184,2025-01-11,Hyderabad,Behrouz Biryani,Desserts,2,489.1,41,4.1,UPI
+ORD0633,CUST0265,2025-01-11,Bengaluru,Dominos,Pizza,3,259.73,35,4.5,UPI
+ORD0387,CUST0128,2025-01-11,Pune,Bawarchi,Burger,4,147.74,24,4.0,UPI
+ORD0217,CUST0268,2025-01-11,Pune,Pizza Hut,Pizza,2,191.96,42,4.1,Credit Card
+ORD0474,CUST0145,2025-01-11,Delhi,Dominos,Biryani,1,540.65,17,4.4,Credit Card
+ORD0967,CUST0008,2025-01-12,Hyderabad,Behrouz Biryani,North Indian,1,257.14,33,4.5,Debit Card
+ORD0518,CUST0094,2025-01-12,Mumbai,Paradise,Burger,3,636.1,44,3.4,Credit Card
+ORD0528,CUST0222,2025-01-12,Mumbai,Paradise,South Indian,4,274.07,36,3.0,Debit Card
+ORD0849,CUST0154,2025-01-12,Bengaluru,Paradise,Desserts,2,386.86,36,4.9,UPI
+ORD0965,CUST0292,2025-01-12,Hyderabad,Pizza Hut,Pizza,5,241.82,26,1.9,Cash
+ORD0795,CUST0286,2025-01-12,Hyderabad,Paradise,Biryani,4,127.31,31,3.7,UPI
+ORD0762,CUST0373,2025-01-12,Mumbai,KFC,Desserts,4,671.71,46,4.1,Credit Card
+ORD0765,CUST0348,2025-01-13,Delhi,Paradise,Desserts,5,316.95,47,4.3,Cash
+ORD0011,CUST0331,2025-01-13,Chennai,Bawarchi,Burger,2,187.95,39,4.6,UPI
+ORD0102,CUST0015,2025-01-13,Chennai,Behrouz Biryani,South Indian,5,583.47,29,4.7,Wallet
+ORD0152,CUST0179,2025-01-14,Hyderabad,Behrouz Biryani,North Indian,5,219.81,39,4.3,Debit Card
+ORD0964,CUST0026,2025-01-14,Bengaluru,Pizza Hut,Chinese,1,255.84,46,3.6,UPI
+ORD0567,CUST0043,2025-01-14,Bengaluru,Pizza Hut,Burger,4,209.32,40,4.3,Debit Card
+ORD0413,CUST0026,2025-01-14,Delhi,Pizza Hut,Chinese,3,288.56,37,3.4,Debit Card
+ORD0580,CUST0090,2025-01-15,Hyderabad,Burger King,Biryani,3,123.58,45,3.9,UPI
+ORD0843,CUST0288,2025-01-15,Mumbai,Subway,North Indian,2,581.72,51,4.4,Cash
+ORD0172,CUST0086,2025-01-15,Hyderabad,Paradise,Chinese,3,491.85,43,3.6,UPI
+ORD0870,CUST0066,2025-01-15,Pune,Paradise,Biryani,2,346.21,28,3.9,UPI
+ORD0198,CUST0359,2025-01-15,Chennai,Mehfil,Burger,4,451.34,44,3.9,UPI
+ORD0549,CUST0247,2025-01-16,Hyderabad,Pizza Hut,Burger,5,281.56,21,3.5,UPI
+ORD0585,CUST0105,2025-01-16,Mumbai,Subway,Burger,4,244.12,30,3.5,Credit Card
+ORD0770,CUST0316,2025-01-17,Hyderabad,AB's,South Indian,5,355.8,42,4.5,Debit Card
+ORD0794,CUST0312,2025-01-17,Delhi,Paradise,North Indian,2,233.45,30,3.0,UPI
+ORD0503,CUST0189,2025-01-17,Delhi,Pizza Hut,Burger,2,483.0,48,5.0,UPI
+ORD0523,CUST0341,2025-01-17,Delhi,Pizza Hut,North Indian,3,403.12,43,4.0,UPI
+ORD0439,CUST0190,2025-01-17,Hyderabad,AB's,Desserts,5,320.25,52,4.3,Wallet
+ORD0278,CUST0151,2025-01-17,Mumbai,Mehfil,Burger,2,313.65,38,3.5,Debit Card
+ORD0322,CUST0163,2025-01-18,Chennai,Bawarchi,Chinese,4,307.7,35,4.6,Cash
+ORD0321,CUST0310,2025-01-19,Delhi,Burger King,Desserts,4,997.34,35,3.4,UPI
+ORD0664,CUST0235,2025-01-20,Pune,Mehfil,Chinese,3,279.67,31,2.9,UPI
+ORD0391,CUST0054,2025-01-20,Chennai,AB's,North Indian,5,162.6,32,4.0,UPI
+ORD0082,CUST0351,2025-01-20,Hyderabad,Bawarchi,Chinese,3,198.19,48,4.4,Wallet
+ORD0835,CUST0078,2025-01-21,Bengaluru,AB's,Burger,5,378.48,40,3.4,Debit Card
+ORD0829,CUST0053,2025-01-22,Mumbai,Dominos,Chinese,2,419.28,43,4.7,UPI
+ORD0958,CUST0350,2025-01-22,Bengaluru,Mehfil,Pizza,3,171.17,24,4.5,Wallet
+ORD0797,CUST0251,2025-01-22,Hyderabad,Behrouz Biryani,North Indian,1,241.86,24,4.2,Debit Card
+ORD0157,CUST0052,2025-01-23,Bengaluru,Burger King,Chinese,1,493.32,46,3.7,UPI
+ORD0224,CUST0081,2025-01-23,Bengaluru,AB's,North Indian,5,85.75,47,2.9,Credit Card
+ORD0752,CUST0054,2025-01-23,Chennai,AB's,Biryani,4,411.11,32,4.2,Cash
+ORD0867,CUST0229,2025-01-24,Bengaluru,Bawarchi,Biryani,5,413.21,24,5.0,Credit Card
+ORD0285,CUST0112,2025-01-25,Hyderabad,KFC,North Indian,2,106.26,32,4.2,UPI
+ORD0694,CUST0132,2025-01-25,Bengaluru,Burger King,South Indian,1,193.09,41,4.5,Cash
+ORD0009,CUST0122,2025-01-25,Delhi,Mehfil,Burger,4,364.65,54,3.0,UPI
+ORD0968,CUST0113,2025-01-25,Bengaluru,Bawarchi,North Indian,5,387.1,44,3.0,UPI
+ORD0272,CUST0128,2025-01-25,Bengaluru,Bawarchi,Chinese,1,692.4,33,2.0,UPI
+ORD0509,CUST0076,2025-01-25,Bengaluru,AB's,Chinese,4,317.6,27,4.3,Credit Card
+ORD0539,CUST0394,2025-01-25,Mumbai,Bawarchi,South Indian,1,225.3,32,4.8,Debit Card
+ORD0013,CUST0373,2025-01-25,Chennai,Pizza Hut,North Indian,3,195.41,44,5.0,Credit Card
+ORD0545,CUST0004,2025-01-26,Hyderabad,Pizza Hut,Desserts,5,202.68,42,5.0,Credit Card
+ORD0815,CUST0283,2025-01-26,Hyderabad,Paradise,Chinese,2,260.64,41,4.2,Cash
+ORD0072,CUST0054,2025-01-26,Hyderabad,Dominos,South Indian,4,198.34,33,5.0,Credit Card
+ORD0830,CUST0165,2025-01-27,Hyderabad,Subway,Biryani,4,351.25,43,3.8,Wallet
+ORD0447,CUST0170,2025-01-27,Hyderabad,Dominos,Biryani,1,188.45,57,4.4,UPI
+ORD0853,CUST0259,2025-01-27,Hyderabad,Paradise,South Indian,2,277.3,15,4.0,UPI
+ORD0861,CUST0251,2025-01-27,Bengaluru,Paradise,Pizza,1,1042.45,39,3.6,Credit Card
+ORD0001,CUST0103,2025-01-28,Delhi,Behrouz Biryani,Burger,4,418.93,20,4.1,Wallet
+ORD0600,CUST0177,2025-01-29,Bengaluru,Behrouz Biryani,Pizza,1,300.23,35,4.8,Credit Card
+ORD0247,CUST0255,2025-01-29,Bengaluru,KFC,Chinese,1,448.41,36,3.0,UPI
+ORD0425,CUST0400,2025-01-29,Mumbai,Pizza Hut,North Indian,1,360.26,34,2.6,UPI
+ORD0470,CUST0124,2025-01-29,Pune,Subway,Chinese,2,155.77,44,4.8,UPI
+ORD0810,CUST0282,2025-01-29,Hyderabad,Dominos,Biryani,2,483.95,28,3.9,UPI
+ORD0686,CUST0136,2025-01-29,Delhi,KFC,Burger,1,286.84,26,3.6,Wallet
+ORD0751,CUST0373,2025-01-31,Hyderabad,Bawarchi,Pizza,5,218.16,31,4.1,Wallet
+ORD0054,CUST0014,2025-01-31,Pune,Subway,North Indian,4,199.04,36,4.2,Debit Card
+ORD0315,CUST0153,2025-02-01,Chennai,Subway,Burger,4,352.86,32,4.2,Cash
+ORD0895,CUST0138,2025-02-01,Delhi,Bawarchi,Pizza,5,182.48,48,4.1,UPI
+ORD0811,CUST0063,2025-02-02,Mumbai,Burger King,North Indian,5,167.37,26,4.4,UPI
+ORD0438,CUST0063,2025-02-03,Delhi,Mehfil,South Indian,3,194.69,37,3.7,Credit Card
+ORD0022,CUST0294,2025-02-03,Mumbai,Pizza Hut,Burger,4,207.54,28,3.6,Credit Card
+ORD0590,CUST0075,2025-02-03,Chennai,Pizza Hut,Desserts,1,278.78,39,5.0,UPI
+ORD0122,CUST0135,2025-02-04,Mumbai,Paradise,Pizza,2,189.59,46,3.1,UPI
+ORD0995,CUST0294,2025-02-04,Chennai,Bawarchi,South Indian,3,271.86,28,3.7,UPI
+ORD0057,CUST0346,2025-02-05,Mumbai,AB's,Pizza,2,558.43,23,4.2,Wallet
+ORD0491,CUST0001,2025-02-05,Mumbai,Bawarchi,Desserts,2,171.38,32,4.9,Credit Card
+ORD0380,CUST0188,2025-02-05,Hyderabad,Behrouz Biryani,Chinese,2,364.74,51,3.7,Credit Card
+ORD0987,CUST0371,2025-02-06,Mumbai,Subway,Burger,5,176.75,39,4.0,UPI
+ORD0703,CUST0202,2025-02-06,Delhi,Burger King,North Indian,4,230.74,39,4.3,Debit Card
+ORD0786,CUST0253,2025-02-06,Hyderabad,Pizza Hut,Pizza,3,427.58,51,3.6,Credit Card
+ORD0698,CUST0275,2025-02-07,Bengaluru,Bawarchi,Biryani,4,373.62,21,4.3,UPI
+ORD0090,CUST0208,2025-02-07,Chennai,KFC,North Indian,1,209.56,43,3.5,UPI
+ORD0112,CUST0139,2025-02-07,Chennai,Bawarchi,Pizza,4,130.35,35,3.8,Debit Card
+ORD0178,CUST0134,2025-02-07,Delhi,Paradise,Pizza,3,206.6,34,3.8,UPI
+ORD0221,CUST0113,2025-02-07,Pune,Behrouz Biryani,Chinese,4,224.4,33,4.8,UPI
+ORD0598,CUST0192,2025-02-08,Hyderabad,KFC,Chinese,5,142.9,28,3.5,UPI
+ORD0820,CUST0385,2025-02-08,Mumbai,Paradise,South Indian,2,315.38,38,3.0,UPI
+ORD0003,CUST0271,2025-02-08,Pune,AB's,Chinese,5,293.05,28,4.4,Cash
+ORD0510,CUST0154,2025-02-08,Pune,Behrouz Biryani,Chinese,1,172.0,35,5.0,UPI
+ORD0166,CUST0036,2025-02-08,Chennai,Pizza Hut,North Indian,2,410.02,26,3.7,Debit Card
+ORD0579,CUST0337,2025-02-08,Mumbai,Subway,Desserts,1,319.77,39,4.4,UPI
+ORD0756,CUST0012,2025-02-08,Mumbai,AB's,Pizza,5,276.99,27,4.5,Cash
+ORD0718,CUST0001,2025-02-09,Chennai,Subway,Desserts,4,101.78,48,3.8,UPI
+ORD0693,CUST0301,2025-02-09,Mumbai,Burger King,North Indian,2,335.57,27,4.7,Debit Card
+ORD0055,CUST0242,2025-02-09,Chennai,Burger King,Desserts,1,288.95,43,4.0,Debit Card
+ORD0720,CUST0348,2025-02-09,Chennai,KFC,Chinese,4,267.17,36,4.8,UPI
+ORD0415,CUST0306,2025-02-09,Delhi,Burger King,Desserts,3,475.75,26,3.2,Cash
+ORD0709,CUST0141,2025-02-09,Chennai,AB's,Biryani,2,309.65,30,4.2,UPI
+ORD0437,CUST0186,2025-02-10,Bengaluru,Behrouz Biryani,Desserts,3,470.6,37,4.3,Debit Card
+ORD0943,CUST0012,2025-02-10,Hyderabad,Pizza Hut,Biryani,1,435.08,26,3.6,Cash
+ORD0905,CUST0126,2025-02-10,Hyderabad,AB's,Pizza,2,483.16,49,3.6,Credit Card
+ORD0171,CUST0243,2025-02-11,Delhi,KFC,Chinese,4,187.54,29,4.0,Credit Card
+ORD0435,CUST0051,2025-02-11,Mumbai,Paradise,North Indian,3,267.59,47,3.5,UPI
+ORD0027,CUST0314,2025-02-11,Hyderabad,AB's,North Indian,5,520.24,36,3.7,UPI
+ORD0146,CUST0393,2025-02-11,Mumbai,Mehfil,Burger,3,488.51,25,2.8,Debit Card
+ORD0508,CUST0247,2025-02-11,Mumbai,Behrouz Biryani,Burger,5,397.0,43,3.3,UPI
+ORD0521,CUST0400,2025-02-13,Hyderabad,Pizza Hut,Burger,4,251.58,24,3.6,UPI
+ORD0737,CUST0213,2025-02-14,Delhi,AB's,South Indian,4,299.47,47,4.8,Credit Card
+ORD0748,CUST0014,2025-02-14,Bengaluru,Subway,Desserts,2,253.01,23,4.2,Debit Card
+ORD0907,CUST0043,2025-02-15,Mumbai,Bawarchi,Burger,4,294.46,39,4.0,Credit Card
+ORD0766,CUST0164,2025-02-15,Delhi,AB's,Desserts,4,138.54,45,2.5,Debit Card
+ORD0869,CUST0398,2025-02-15,Pune,Dominos,South Indian,4,905.87,30,4.9,UPI
+ORD0460,CUST0365,2025-02-15,Mumbai,AB's,Chinese,2,277.18,36,3.4,Wallet
+ORD0085,CUST0215,2025-02-16,Hyderabad,Pizza Hut,North Indian,4,246.35,43,4.2,UPI
+ORD0546,CUST0016,2025-02-16,Hyderabad,Bawarchi,South Indian,3,143.98,57,4.1,Wallet
+ORD0203,CUST0225,2025-02-16,Delhi,Burger King,Burger,2,343.83,36,4.9,Cash
+ORD0659,CUST0122,2025-02-16,Bengaluru,Mehfil,Desserts,4,489.2,29,4.6,Credit Card
+ORD0307,CUST0075,2025-02-18,Pune,Dominos,North Indian,2,323.11,25,3.7,Debit Card
+ORD0296,CUST0233,2025-02-18,Hyderabad,AB's,Biryani,1,268.6,56,3.7,Debit Card
+ORD0863,CUST0112,2025-02-19,Mumbai,AB's,Biryani,5,214.74,29,4.4,Debit Card
+ORD0246,CUST0123,2025-02-20,Bengaluru,Burger King,Biryani,1,232.95,26,4.1,Credit Card
+ORD0357,CUST0304,2025-02-20,Delhi,Behrouz Biryani,North Indian,4,242.16,23,4.0,UPI
+ORD0639,CUST0339,2025-02-21,Hyderabad,Paradise,Chinese,1,249.82,16,3.2,Credit Card
+ORD0397,CUST0114,2025-02-22,Bengaluru,AB's,Pizza,2,432.87,34,3.1,Cash
+ORD0352,CUST0286,2025-02-23,Hyderabad,Pizza Hut,Desserts,3,861.11,24,3.4,UPI
+ORD0658,CUST0223,2025-02-23,Bengaluru,Burger King,Desserts,3,246.16,33,4.5,UPI
+ORD0483,CUST0318,2025-02-24,Mumbai,Burger King,Desserts,2,367.19,38,4.4,Debit Card
+ORD0334,CUST0195,2025-02-24,Bengaluru,Burger King,Pizza,5,360.74,42,3.7,Credit Card
+ORD0341,CUST0238,2025-02-24,Mumbai,AB's,Pizza,5,367.1,30,4.3,Debit Card
+ORD0973,CUST0303,2025-02-24,Delhi,KFC,Burger,4,151.47,24,3.4,Cash
+ORD0261,CUST0326,2025-02-24,Hyderabad,Mehfil,Chinese,1,413.11,33,4.8,Credit Card
+ORD0717,CUST0361,2025-02-25,Mumbai,Subway,South Indian,3,288.36,54,3.7,Cash
+ORD0525,CUST0100,2025-02-26,Hyderabad,AB's,Pizza,1,144.1,35,3.6,Debit Card
+ORD0842,CUST0369,2025-02-27,Bengaluru,Bawarchi,Desserts,1,333.55,19,3.7,Debit Card
+ORD0814,CUST0315,2025-02-27,Hyderabad,AB's,Desserts,3,282.28,47,3.6,Wallet
+ORD0732,CUST0317,2025-02-28,Delhi,Behrouz Biryani,North Indian,4,207.16,48,4.4,Credit Card
+ORD0406,CUST0393,2025-02-28,Bengaluru,AB's,Burger,4,486.55,45,3.3,UPI
+ORD0731,CUST0173,2025-02-28,Hyderabad,Subway,Chinese,3,216.56,31,3.9,UPI
+ORD0641,CUST0144,2025-02-28,Chennai,Behrouz Biryani,Burger,2,639.39,25,4.0,UPI
+ORD0991,CUST0238,2025-02-28,Mumbai,Dominos,Chinese,3,432.02,42,4.0,Debit Card
+ORD0543,CUST0257,2025-02-28,Hyderabad,Pizza Hut,Chinese,4,384.68,48,4.1,UPI
+ORD0126,CUST0033,2025-03-01,Bengaluru,Subway,Desserts,1,229.97,43,4.2,UPI
+ORD0855,CUST0306,2025-03-01,Chennai,Paradise,Desserts,1,217.13,44,4.7,Credit Card
+ORD0783,CUST0397,2025-03-01,Delhi,AB's,Desserts,4,152.56,51,4.2,Credit Card
+ORD0627,CUST0019,2025-03-02,Bengaluru,Paradise,Burger,3,307.42,16,4.0,UPI
+ORD0666,CUST0146,2025-03-02,Pune,Subway,South Indian,2,228.03,39,4.1,Debit Card
+ORD0506,CUST0278,2025-03-02,Hyderabad,Behrouz Biryani,South Indian,5,286.89,35,4.0,UPI
+ORD0634,CUST0284,2025-03-03,Delhi,KFC,Chinese,3,376.51,43,3.5,Cash
+ORD0669,CUST0009,2025-03-03,Hyderabad,Burger King,North Indian,3,323.7,29,5.0,UPI
+ORD0068,CUST0360,2025-03-03,Delhi,KFC,North Indian,4,380.01,32,4.1,Credit Card
+ORD0142,CUST0255,2025-03-03,Hyderabad,Bawarchi,Desserts,5,224.18,35,3.7,Debit Card
+ORD0304,CUST0120,2025-03-04,Pune,Burger King,Pizza,3,230.21,45,4.3,Wallet
+ORD0270,CUST0199,2025-03-04,Mumbai,Behrouz Biryani,South Indian,5,360.72,44,4.2,UPI
+ORD0292,CUST0140,2025-03-04,Pune,Mehfil,Chinese,5,214.35,53,5.0,Debit Card
+ORD0645,CUST0396,2025-03-04,Mumbai,Behrouz Biryani,Desserts,5,288.05,40,5.0,Cash
+ORD0158,CUST0096,2025-03-04,Delhi,KFC,South Indian,1,124.55,36,3.4,Credit Card
+ORD0885,CUST0166,2025-03-05,Bengaluru,Burger King,North Indian,2,134.13,40,3.2,UPI
+ORD0461,CUST0372,2025-03-05,Bengaluru,Bawarchi,Pizza,5,156.19,40,4.1,Cash
+ORD0611,CUST0183,2025-03-06,Mumbai,AB's,Chinese,2,211.2,33,4.7,Cash
+ORD0356,CUST0317,2025-03-08,Hyderabad,Paradise,Burger,1,197.38,53,4.2,UPI
+ORD0015,CUST0360,2025-03-08,Delhi,AB's,Burger,4,377.22,27,3.4,UPI
+ORD0169,CUST0327,2025-03-08,Pune,Pizza Hut,Pizza,1,197.22,56,3.8,UPI
+ORD0014,CUST0100,2025-03-09,Delhi,AB's,Chinese,3,240.17,42,3.0,Debit Card
+ORD0679,CUST0283,2025-03-09,Delhi,AB's,Burger,1,306.27,37,4.6,Credit Card
+ORD0116,CUST0289,2025-03-10,Mumbai,Paradise,Desserts,3,101.61,36,3.7,UPI
+ORD0487,CUST0396,2025-03-10,Pune,Burger King,Burger,4,213.51,45,3.9,Credit Card
+ORD0215,CUST0318,2025-03-10,Mumbai,Bawarchi,Biryani,2,495.99,33,3.3,Credit Card
+ORD0041,CUST0055,2025-03-11,Delhi,Pizza Hut,North Indian,2,249.91,31,4.3,Wallet
+ORD0854,CUST0379,2025-03-13,Chennai,Pizza Hut,Desserts,4,241.92,23,3.8,UPI
+ORD0642,CUST0373,2025-03-13,Chennai,Dominos,Desserts,4,251.28,45,4.8,UPI
+ORD0884,CUST0249,2025-03-13,Chennai,AB's,Burger,3,307.65,50,3.6,Credit Card
+ORD0888,CUST0247,2025-03-13,Bengaluru,Paradise,Biryani,5,249.25,35,4.4,UPI
+ORD0621,CUST0084,2025-03-14,Pune,Mehfil,Biryani,2,193.22,40,3.8,Credit Card
+ORD0940,CUST0001,2025-03-14,Bengaluru,AB's,North Indian,5,388.81,15,3.3,Cash
+ORD0500,CUST0373,2025-03-14,Chennai,Burger King,North Indian,5,357.75,17,3.9,Debit Card
+ORD0779,CUST0201,2025-03-15,Pune,Subway,South Indian,4,248.77,23,3.1,UPI
+ORD0824,CUST0351,2025-03-16,Delhi,Mehfil,Pizza,4,100.9,35,3.6,UPI
+ORD0430,CUST0354,2025-03-16,Pune,KFC,South Indian,2,543.95,30,5.0,UPI
+ORD0062,CUST0367,2025-03-16,Mumbai,Subway,Pizza,4,189.15,28,3.5,Debit Card
+ORD0274,CUST0338,2025-03-16,Mumbai,Behrouz Biryani,Desserts,2,151.1,25,5.0,UPI
+ORD0121,CUST0028,2025-03-17,Hyderabad,AB's,Chinese,1,344.23,32,3.9,Debit Card
+ORD0442,CUST0314,2025-03-17,Mumbai,Paradise,South Indian,3,244.76,30,4.1,UPI
+ORD0906,CUST0235,2025-03-17,Pune,Mehfil,North Indian,5,383.43,29,3.3,UPI
+ORD0922,CUST0184,2025-03-18,Chennai,Mehfil,Desserts,3,224.02,47,3.4,Debit Card
+ORD0761,CUST0156,2025-03-18,Hyderabad,KFC,Pizza,5,101.35,34,3.8,UPI
+ORD0141,CUST0218,2025-03-19,Chennai,Mehfil,Pizza,2,279.23,37,4.4,Cash
+ORD0324,CUST0169,2025-03-19,Delhi,Paradise,Burger,3,314.09,39,3.4,Wallet
+ORD0364,CUST0172,2025-03-19,Hyderabad,Behrouz Biryani,Biryani,2,366.67,32,4.6,UPI
+ORD0860,CUST0222,2025-03-20,Hyderabad,Burger King,Desserts,4,393.02,49,4.3,UPI
+ORD0813,CUST0342,2025-03-20,Hyderabad,Pizza Hut,Chinese,2,451.94,54,3.6,Cash
+ORD0530,CUST0023,2025-03-21,Hyderabad,KFC,North Indian,1,363.85,43,4.3,UPI
+ORD0909,CUST0371,2025-03-21,Hyderabad,Behrouz Biryani,Chinese,1,285.95,33,3.6,Debit Card
+ORD0402,CUST0155,2025-03-22,Hyderabad,Paradise,Pizza,3,374.62,63,3.8,Debit Card
+ORD0535,CUST0100,2025-03-22,Mumbai,Pizza Hut,Pizza,3,643.55,43,4.1,UPI
+ORD0707,CUST0126,2025-03-22,Chennai,KFC,Desserts,4,264.36,48,4.6,Credit Card
+ORD0383,CUST0253,2025-03-23,Mumbai,Pizza Hut,South Indian,4,302.43,35,4.2,UPI
+ORD0757,CUST0330,2025-03-23,Pune,Paradise,Burger,1,336.06,49,3.4,UPI
+ORD0984,CUST0014,2025-03-23,Delhi,Bawarchi,Burger,1,190.16,38,4.6,Credit Card
+ORD0563,CUST0323,2025-03-23,Pune,Bawarchi,Burger,3,207.82,45,4.1,UPI
+ORD0026,CUST0161,2025-03-24,Delhi,Paradise,Biryani,4,304.48,42,4.0,UPI
+ORD0828,CUST0023,2025-03-25,Bengaluru,Dominos,Desserts,3,186.12,39,2.5,Debit Card
+ORD0955,CUST0214,2025-03-25,Hyderabad,Paradise,Desserts,4,168.58,53,4.8,Debit Card
+ORD0950,CUST0073,2025-03-25,Bengaluru,AB's,Chinese,1,256.03,30,5.0,UPI
+ORD0838,CUST0051,2025-03-25,Chennai,Subway,Biryani,1,283.51,19,3.8,UPI
+ORD0298,CUST0147,2025-03-25,Delhi,Paradise,Desserts,2,158.67,38,3.8,Credit Card
+ORD0105,CUST0345,2025-03-25,Mumbai,KFC,Burger,3,290.7,26,3.0,Wallet
+ORD0377,CUST0181,2025-03-26,Delhi,Mehfil,Pizza,4,297.18,47,3.7,Debit Card
+ORD0911,CUST0249,2025-03-27,Mumbai,Pizza Hut,Desserts,3,292.5,55,4.2,Credit Card
+ORD0183,CUST0340,2025-03-27,Chennai,Pizza Hut,Desserts,4,286.53,42,2.8,Wallet
+ORD0552,CUST0160,2025-03-27,Hyderabad,Paradise,North Indian,1,236.1,34,2.7,Cash
+ORD0006,CUST0189,2025-03-27,Bengaluru,AB's,Pizza,1,192.39,33,3.3,UPI
+ORD0340,CUST0022,2025-03-28,Delhi,AB's,South Indian,4,401.79,18,3.5,Debit Card
+ORD0966,CUST0257,2025-03-28,Mumbai,Paradise,Chinese,5,255.32,40,3.8,Wallet
+ORD0443,CUST0058,2025-03-28,Mumbai,Pizza Hut,Pizza,2,228.38,16,4.3,Debit Card
+ORD0904,CUST0205,2025-03-29,Chennai,Bawarchi,Chinese,5,456.64,41,3.8,Debit Card
+ORD0363,CUST0017,2025-03-29,Chennai,Subway,South Indian,3,519.16,27,3.6,Credit Card
+ORD0540,CUST0250,2025-03-30,Delhi,Behrouz Biryani,Burger,5,81.34,20,3.9,UPI
+ORD0677,CUST0170,2025-03-30,Hyderabad,Dominos,Burger,5,261.47,31,4.1,Cash
+ORD0144,CUST0359,2025-03-30,Bengaluru,Mehfil,South Indian,1,159.38,67,4.9,Wallet
+ORD0147,CUST0207,2025-03-30,Bengaluru,Bawarchi,Chinese,5,100.26,18,4.4,UPI
+ORD0273,CUST0039,2025-03-31,Bengaluru,Bawarchi,Biryani,4,245.79,29,4.2,UPI
+ORD0929,CUST0160,2025-03-31,Hyderabad,Behrouz Biryani,Chinese,2,444.39,40,4.2,UPI
+ORD0702,CUST0091,2025-03-31,Hyderabad,KFC,Chinese,5,255.26,61,4.2,Credit Card
+ORD0087,CUST0190,2025-03-31,Mumbai,Dominos,Biryani,3,320.17,23,4.7,UPI
+ORD0359,CUST0004,2025-04-02,Delhi,Behrouz Biryani,South Indian,2,204.41,36,2.7,UPI
+ORD0244,CUST0203,2025-04-02,Hyderabad,KFC,North Indian,4,245.0,48,3.6,UPI
+ORD0834,CUST0085,2025-04-02,Pune,Mehfil,Pizza,3,211.94,45,3.6,UPI
+ORD0729,CUST0173,2025-04-02,Pune,AB's,South Indian,3,294.95,41,3.9,Debit Card
+ORD0912,CUST0151,2025-04-02,Pune,Behrouz Biryani,Biryani,3,256.66,41,3.5,UPI
+ORD0996,CUST0227,2025-04-03,Bengaluru,Burger King,South Indian,2,281.48,56,3.8,Debit Card
+ORD0857,CUST0054,2025-04-03,Chennai,AB's,South Indian,4,298.25,35,4.6,Credit Card
+ORD0113,CUST0081,2025-04-04,Hyderabad,AB's,South Indian,4,269.52,39,4.2,Wallet
+ORD0067,CUST0050,2025-04-04,Mumbai,Dominos,Desserts,1,371.64,36,5.0,UPI
+ORD0893,CUST0285,2025-04-05,Mumbai,AB's,Pizza,2,180.61,43,3.2,Cash
+ORD0048,CUST0329,2025-04-05,Chennai,Pizza Hut,Chinese,4,317.75,47,3.9,Credit Card
+ORD0114,CUST0392,2025-04-05,Delhi,Paradise,Biryani,2,125.1,39,3.9,UPI
+ORD0208,CUST0315,2025-04-05,Mumbai,Paradise,Chinese,2,167.39,37,3.8,UPI
+ORD0362,CUST0049,2025-04-06,Chennai,Burger King,Desserts,5,411.65,41,4.2,Credit Card
+ORD0596,CUST0394,2025-04-06,Pune,KFC,Biryani,3,244.32,32,4.5,Cash
+ORD0358,CUST0147,2025-04-07,Chennai,Subway,Burger,2,296.84,32,3.1,Debit Card
+ORD0179,CUST0284,2025-04-07,Hyderabad,Mehfil,Burger,4,421.24,29,4.0,Wallet
+ORD0681,CUST0194,2025-04-08,Delhi,Subway,Pizza,2,462.87,34,4.0,Debit Card
+ORD0573,CUST0302,2025-04-08,Chennai,Mehfil,North Indian,1,315.35,18,4.3,Wallet
+ORD0453,CUST0053,2025-04-08,Hyderabad,Subway,Chinese,5,263.47,23,3.6,UPI
+ORD0427,CUST0371,2025-04-08,Bengaluru,KFC,Chinese,5,229.06,30,4.4,Credit Card
+ORD0482,CUST0117,2025-04-08,Pune,AB's,North Indian,4,131.4,36,3.9,Credit Card
+ORD0819,CUST0099,2025-04-09,Mumbai,KFC,Burger,3,412.43,22,4.3,Wallet
+ORD0663,CUST0221,2025-04-09,Bengaluru,Mehfil,North Indian,4,288.77,37,3.2,UPI
+ORD0520,CUST0204,2025-04-11,Mumbai,Dominos,Burger,5,154.61,41,4.3,Credit Card
+ORD0028,CUST0022,2025-04-11,Hyderabad,Mehfil,Chinese,1,142.85,32,3.1,UPI
+ORD0108,CUST0344,2025-04-11,Mumbai,Mehfil,Biryani,4,240.7,35,2.8,UPI
+ORD0254,CUST0395,2025-04-11,Chennai,Subway,Desserts,5,854.22,47,4.7,Debit Card
+ORD0516,CUST0069,2025-04-12,Chennai,Burger King,Desserts,3,515.57,42,3.4,UPI
+ORD0900,CUST0069,2025-04-12,Hyderabad,Paradise,North Indian,1,206.76,29,4.3,UPI
+ORD0565,CUST0168,2025-04-13,Delhi,Subway,North Indian,2,200.92,24,4.0,Credit Card
+ORD0925,CUST0352,2025-04-13,Mumbai,Bawarchi,Biryani,1,322.9,45,4.0,Debit Card
+ORD0151,CUST0380,2025-04-14,Hyderabad,Burger King,Biryani,1,247.39,27,3.5,Debit Card
+ORD0507,CUST0349,2025-04-14,Delhi,Subway,North Indian,4,423.42,26,4.2,Debit Card
+ORD0231,CUST0343,2025-04-14,Mumbai,Bawarchi,Desserts,2,480.58,23,4.3,Cash
+ORD0234,CUST0385,2025-04-14,Hyderabad,Paradise,Desserts,1,169.24,34,4.5,Credit Card
+ORD0165,CUST0029,2025-04-14,Mumbai,Bawarchi,Pizza,2,383.04,38,4.6,Debit Card
+ORD0164,CUST0171,2025-04-14,Bengaluru,KFC,North Indian,3,313.71,50,3.6,Wallet
+ORD0683,CUST0029,2025-04-15,Bengaluru,Dominos,South Indian,5,254.17,21,3.0,Credit Card
+ORD0243,CUST0324,2025-04-16,Delhi,Paradise,Desserts,1,539.89,32,4.2,UPI
+ORD0933,CUST0277,2025-04-16,Delhi,AB's,Burger,4,383.44,34,4.2,Credit Card
+ORD0649,CUST0151,2025-04-17,Pune,Behrouz Biryani,Desserts,5,208.44,43,2.9,UPI
+ORD0570,CUST0397,2025-04-18,Delhi,Behrouz Biryani,Pizza,2,427.79,35,4.7,Cash
+ORD0514,CUST0285,2025-04-18,Bengaluru,KFC,Biryani,4,179.05,34,4.6,Debit Card
+ORD0586,CUST0391,2025-04-18,Chennai,Paradise,Biryani,4,651.55,58,3.0,Credit Card
+ORD0017,CUST0131,2025-04-19,Bengaluru,Mehfil,Chinese,2,180.47,28,5.0,Debit Card
+ORD0426,CUST0142,2025-04-19,Chennai,Behrouz Biryani,Pizza,4,221.86,37,3.9,Credit Card
+ORD0256,CUST0144,2025-04-20,Hyderabad,Bawarchi,North Indian,2,282.14,44,4.0,UPI
+ORD0233,CUST0225,2025-04-21,Hyderabad,Behrouz Biryani,Biryani,2,781.67,17,3.4,Cash
+ORD0019,CUST0309,2025-04-21,Delhi,Pizza Hut,Desserts,1,614.54,37,2.8,Wallet
+ORD0173,CUST0284,2025-04-21,Hyderabad,Burger King,Biryani,3,287.78,34,4.6,UPI
+ORD0484,CUST0279,2025-04-21,Chennai,Burger King,Burger,1,440.15,56,4.3,UPI
+ORD0023,CUST0386,2025-04-21,Mumbai,Mehfil,Chinese,4,418.41,24,4.0,UPI
+ORD0952,CUST0249,2025-04-21,Chennai,Paradise,Burger,1,516.86,22,4.8,Credit Card
+ORD0021,CUST0344,2025-04-21,Mumbai,Bawarchi,Chinese,2,384.56,48,3.2,UPI
+ORD0379,CUST0099,2025-04-22,Hyderabad,KFC,North Indian,4,425.2,49,4.3,Credit Card
+ORD0042,CUST0244,2025-04-22,Bengaluru,Bawarchi,Pizza,3,259.28,18,4.6,Cash
+ORD0083,CUST0304,2025-04-23,Delhi,Dominos,Chinese,2,218.05,42,4.5,Debit Card
+ORD0768,CUST0136,2025-04-23,Delhi,Dominos,Biryani,1,382.6,33,3.5,UPI
+ORD0476,CUST0319,2025-04-23,Pune,Dominos,North Indian,2,337.75,47,4.2,UPI
+ORD0327,CUST0289,2025-04-23,Hyderabad,Behrouz Biryani,Burger,1,359.15,18,4.5,Wallet
+ORD0708,CUST0173,2025-04-24,Hyderabad,AB's,South Indian,3,333.4,30,3.1,Credit Card
+ORD0328,CUST0398,2025-04-24,Pune,Behrouz Biryani,Pizza,4,259.89,37,4.3,Credit Card
+ORD0411,CUST0170,2025-04-25,Hyderabad,Bawarchi,Biryani,1,316.75,17,4.1,Debit Card
+ORD0209,CUST0374,2025-04-25,Delhi,Burger King,Biryani,4,199.45,37,4.3,UPI
+ORD0714,CUST0148,2025-04-25,Mumbai,AB's,North Indian,5,350.27,44,3.9,UPI
+ORD0923,CUST0281,2025-04-26,Mumbai,Bawarchi,South Indian,4,206.67,27,3.8,UPI
+ORD0444,CUST0342,2025-04-27,Delhi,Dominos,North Indian,3,322.48,15,4.2,Cash
+ORD0882,CUST0347,2025-04-27,Hyderabad,Behrouz Biryani,Pizza,1,265.14,33,4.2,Credit Card
+ORD0267,CUST0147,2025-04-27,Hyderabad,Paradise,Chinese,2,380.99,29,3.3,UPI
+ORD0556,CUST0178,2025-04-27,Hyderabad,Dominos,Chinese,4,402.78,35,4.6,Cash
+ORD0077,CUST0218,2025-04-28,Chennai,Paradise,Chinese,5,428.73,28,4.0,Debit Card
+ORD0066,CUST0081,2025-04-28,Pune,Subway,Chinese,5,270.18,30,4.5,UPI
+ORD0302,CUST0152,2025-04-28,Mumbai,Behrouz Biryani,Biryani,3,245.72,21,4.9,Credit Card
+ORD0190,CUST0225,2025-04-28,Mumbai,Subway,South Indian,3,494.97,33,4.1,Cash
+ORD0390,CUST0223,2025-04-29,Mumbai,Subway,Biryani,2,163.08,26,4.1,Credit Card
+ORD0978,CUST0028,2025-04-29,Bengaluru,Mehfil,Burger,4,198.29,23,4.4,Credit Card
+ORD0798,CUST0365,2025-04-30,Delhi,Dominos,Chinese,1,143.86,38,3.6,Credit Card
+ORD0676,CUST0168,2025-04-30,Delhi,Bawarchi,North Indian,4,423.73,29,4.5,Debit Card
+ORD0366,CUST0158,2025-04-30,Hyderabad,KFC,South Indian,3,406.24,34,4.8,Credit Card
+ORD0405,CUST0104,2025-04-30,Hyderabad,Bawarchi,South Indian,3,201.25,35,3.0,Cash
+ORD0931,CUST0122,2025-05-02,Chennai,Paradise,Biryani,5,278.27,38,3.5,UPI
+ORD0459,CUST0262,2025-05-02,Delhi,Behrouz Biryani,South Indian,1,573.5,41,3.8,Credit Card
+ORD0971,CUST0180,2025-05-02,Chennai,Mehfil,Biryani,5,271.45,30,4.0,Credit Card
+ORD0937,CUST0317,2025-05-03,Mumbai,Paradise,Desserts,4,334.05,18,3.5,UPI
+ORD0187,CUST0348,2025-05-03,Pune,Pizza Hut,Pizza,3,326.87,25,4.1,Credit Card
+ORD0685,CUST0339,2025-05-03,Mumbai,Mehfil,Pizza,2,424.33,52,4.7,UPI
+ORD0697,CUST0252,2025-05-04,Hyderabad,Mehfil,Chinese,3,444.18,32,4.8,UPI
+ORD0155,CUST0231,2025-05-05,Mumbai,Subway,Desserts,5,439.83,45,5.0,Wallet
+ORD0007,CUST0021,2025-05-06,Delhi,Behrouz Biryani,Chinese,1,472.87,20,3.7,UPI
+ORD0960,CUST0319,2025-05-07,Chennai,Behrouz Biryani,North Indian,2,303.42,34,3.5,UPI
+ORD0242,CUST0247,2025-05-07,Chennai,KFC,Biryani,3,348.13,41,4.7,UPI
+ORD0408,CUST0246,2025-05-08,Hyderabad,Burger King,Desserts,2,184.21,46,4.5,UPI
+ORD0433,CUST0215,2025-05-08,Pune,Bawarchi,Pizza,3,419.5,38,3.2,UPI
+ORD0279,CUST0298,2025-05-08,Chennai,Burger King,Pizza,1,419.81,36,2.8,Credit Card
+ORD0504,CUST0192,2025-05-09,Hyderabad,AB's,Chinese,4,258.56,30,4.2,Debit Card
+ORD0104,CUST0065,2025-05-10,Hyderabad,Behrouz Biryani,South Indian,1,470.05,17,5.0,Debit Card
+ORD0207,CUST0152,2025-05-10,Hyderabad,Paradise,Biryani,5,261.86,39,4.5,Credit Card
+ORD0462,CUST0350,2025-05-10,Bengaluru,KFC,Chinese,5,128.41,26,3.4,Credit Card
+ORD0826,CUST0358,2025-05-10,Hyderabad,Behrouz Biryani,North Indian,5,540.47,36,4.2,Debit Card
+ORD0512,CUST0086,2025-05-11,Delhi,Behrouz Biryani,Chinese,5,202.83,46,4.3,UPI
+ORD0574,CUST0386,2025-05-11,Mumbai,Bawarchi,South Indian,2,290.0,40,3.9,Credit Card
+ORD0336,CUST0033,2025-05-11,Bengaluru,Burger King,Biryani,5,371.44,30,3.8,UPI
+ORD0992,CUST0363,2025-05-11,Mumbai,Paradise,Desserts,5,320.88,49,4.1,UPI
+ORD0143,CUST0398,2025-05-12,Bengaluru,Dominos,Biryani,1,91.96,37,5.0,Debit Card
+ORD0332,CUST0392,2025-05-12,Pune,Paradise,Chinese,4,443.85,45,4.0,UPI
+ORD0746,CUST0233,2025-05-13,Mumbai,Burger King,Pizza,5,143.14,27,4.2,UPI
+ORD0075,CUST0310,2025-05-13,Hyderabad,Bawarchi,Desserts,1,320.38,51,4.9,Credit Card
+ORD0239,CUST0218,2025-05-13,Hyderabad,Paradise,Burger,3,189.66,48,3.6,UPI
+ORD0812,CUST0217,2025-05-14,Pune,Mehfil,Burger,3,384.33,26,3.7,Credit Card
+ORD0065,CUST0206,2025-05-14,Delhi,KFC,South Indian,5,300.3,35,4.1,Credit Card
+ORD0450,CUST0054,2025-05-14,Mumbai,Pizza Hut,North Indian,4,135.03,29,4.7,Debit Card
+ORD0222,CUST0101,2025-05-14,Bengaluru,KFC,Biryani,2,360.99,30,4.0,UPI
+ORD0168,CUST0160,2025-05-14,Pune,KFC,South Indian,1,352.72,39,3.5,Debit Card
+ORD0200,CUST0137,2025-05-16,Hyderabad,Subway,Desserts,2,399.95,46,5.0,Wallet
+ORD0120,CUST0041,2025-05-17,Mumbai,KFC,South Indian,2,209.34,46,4.3,UPI
+ORD0051,CUST0388,2025-05-17,Hyderabad,Mehfil,Pizza,2,149.43,25,3.6,Cash
+ORD0558,CUST0380,2025-05-17,Pune,Burger King,Pizza,1,386.47,27,4.4,Credit Card
+ORD0687,CUST0365,2025-05-17,Bengaluru,Paradise,South Indian,2,181.51,40,3.9,Debit Card
+ORD0264,CUST0148,2025-05-17,Chennai,Pizza Hut,Biryani,3,329.72,31,5.0,UPI
+ORD0100,CUST0041,2025-05-18,Hyderabad,Pizza Hut,North Indian,3,323.78,44,4.6,Credit Card
+ORD0092,CUST0338,2025-05-19,Mumbai,Burger King,Desserts,1,276.31,26,4.0,Cash
+ORD0084,CUST0271,2025-05-20,Delhi,Burger King,North Indian,5,444.61,35,3.7,UPI
+ORD0624,CUST0342,2025-05-20,Mumbai,KFC,South Indian,3,726.35,27,3.0,UPI
+ORD0594,CUST0249,2025-05-21,Pune,Behrouz Biryani,Pizza,3,354.48,31,3.8,UPI
+ORD0230,CUST0054,2025-05-21,Hyderabad,Mehfil,North Indian,5,333.39,37,3.7,Debit Card
+ORD0311,CUST0254,2025-05-21,Bengaluru,KFC,North Indian,2,256.89,47,4.0,Cash
+ORD0614,CUST0217,2025-05-22,Delhi,Subway,South Indian,4,693.1,26,4.7,Credit Card
+ORD0088,CUST0296,2025-05-22,Delhi,Paradise,Pizza,2,249.28,34,3.5,UPI
+ORD0159,CUST0388,2025-05-23,Chennai,Paradise,Desserts,2,497.23,40,4.7,Wallet
+ORD0542,CUST0096,2025-05-23,Pune,KFC,Burger,1,184.3,49,3.3,Credit Card
+ORD0932,CUST0051,2025-05-23,Mumbai,Pizza Hut,South Indian,4,525.09,33,3.8,Cash
+ORD0320,CUST0194,2025-05-24,Chennai,Bawarchi,Burger,3,278.15,33,4.2,Credit Card
+ORD0010,CUST0215,2025-05-25,Chennai,Behrouz Biryani,South Indian,3,517.76,36,3.9,UPI
+ORD0670,CUST0074,2025-05-25,Hyderabad,KFC,Desserts,1,116.17,25,4.0,UPI
+ORD0856,CUST0268,2025-05-25,Delhi,KFC,Chinese,1,341.79,51,3.5,UPI
+ORD0161,CUST0231,2025-05-25,Hyderabad,Dominos,North Indian,5,316.72,37,4.1,UPI
+ORD0617,CUST0286,2025-05-26,Mumbai,Paradise,North Indian,3,405.02,52,4.0,Credit Card
+ORD0432,CUST0288,2025-05-26,Delhi,Burger King,Chinese,4,301.82,42,4.1,UPI
+ORD0018,CUST0150,2025-05-26,Mumbai,Dominos,Biryani,2,120.49,35,3.4,Credit Card
+ORD0972,CUST0207,2025-05-27,Mumbai,Dominos,Biryani,1,539.56,42,4.8,Cash
+ORD0726,CUST0134,2025-05-27,Bengaluru,Pizza Hut,Desserts,4,276.68,42,4.3,UPI
+ORD0840,CUST0205,2025-05-27,Hyderabad,Subway,Desserts,5,221.62,28,3.7,Debit Card
+ORD0378,CUST0095,2025-05-27,Hyderabad,Mehfil,North Indian,1,413.73,33,4.0,UPI
+ORD0301,CUST0131,2025-05-28,Chennai,Behrouz Biryani,Biryani,1,385.51,38,3.8,UPI
+ORD0643,CUST0069,2025-05-28,Hyderabad,Dominos,North Indian,3,232.48,28,4.1,Debit Card
+ORD0913,CUST0183,2025-05-28,Delhi,Subway,Burger,2,397.0,20,3.8,UPI
+ORD0493,CUST0290,2025-05-28,Pune,Behrouz Biryani,North Indian,4,275.28,42,3.7,UPI
+ORD0216,CUST0052,2025-05-28,Bengaluru,Pizza Hut,North Indian,2,174.23,22,4.4,Debit Card
+ORD0262,CUST0349,2025-05-29,Bengaluru,Bawarchi,South Indian,2,381.47,33,3.5,UPI
+ORD0471,CUST0106,2025-05-29,Bengaluru,Dominos,Pizza,1,251.16,25,4.0,Cash
+ORD0534,CUST0325,2025-05-29,Chennai,Burger King,Pizza,5,232.57,42,3.8,UPI
+ORD0293,CUST0037,2025-05-30,Delhi,KFC,Chinese,1,366.08,25,4.2,Cash
+ORD0986,CUST0312,2025-05-30,Hyderabad,Burger King,Chinese,1,222.89,46,3.8,Debit Card
+ORD0038,CUST0175,2025-05-30,Mumbai,AB's,Biryani,3,384.93,25,4.0,Cash
+ORD0376,CUST0302,2025-05-31,Mumbai,Dominos,South Indian,1,363.32,47,3.3,UPI
+ORD0284,CUST0346,2025-06-01,Mumbai,Subway,Burger,4,160.23,38,3.6,Debit Card
+ORD0569,CUST0285,2025-06-01,Bengaluru,Bawarchi,Chinese,1,670.72,37,3.2,UPI
+ORD0485,CUST0127,2025-06-01,Hyderabad,Pizza Hut,North Indian,3,197.74,34,3.4,UPI
+ORD0049,CUST0167,2025-06-01,Hyderabad,Behrouz Biryani,Pizza,2,323.75,38,3.5,Credit Card
+ORD0441,CUST0150,2025-06-02,Chennai,Pizza Hut,Chinese,4,438.05,39,4.1,Debit Card
+ORD0160,CUST0222,2025-06-02,Chennai,KFC,Desserts,2,290.05,22,3.9,UPI
+ORD0637,CUST0384,2025-06-02,Delhi,Paradise,South Indian,5,407.3,35,3.7,Cash
+ORD0619,CUST0369,2025-06-02,Hyderabad,Subway,Pizza,4,132.68,52,4.3,UPI
+ORD0871,CUST0075,2025-06-02,Hyderabad,Dominos,Biryani,3,367.65,51,3.8,UPI
+ORD0499,CUST0237,2025-06-03,Bengaluru,KFC,Burger,2,332.88,44,4.2,UPI
+ORD0424,CUST0264,2025-06-03,Bengaluru,Pizza Hut,South Indian,4,221.77,40,4.6,Wallet
+ORD0924,CUST0195,2025-06-03,Mumbai,KFC,Chinese,5,436.81,46,4.9,UPI
+ORD0294,CUST0160,2025-06-03,Hyderabad,Mehfil,South Indian,2,410.93,41,4.4,Cash
+ORD0268,CUST0148,2025-06-03,Chennai,Subway,Biryani,3,329.51,38,4.6,Debit Card
+ORD0743,CUST0147,2025-06-04,Chennai,KFC,Desserts,2,200.48,39,3.7,Cash
+ORD0767,CUST0090,2025-06-04,Bengaluru,Mehfil,North Indian,5,208.06,24,3.0,Credit Card
+ORD0295,CUST0009,2025-06-05,Bengaluru,AB's,Desserts,4,217.93,34,3.6,Credit Card
+ORD0177,CUST0062,2025-06-06,Hyderabad,Pizza Hut,Burger,3,422.75,35,4.9,Debit Card
+ORD0202,CUST0165,2025-06-06,Bengaluru,AB's,South Indian,5,314.04,46,3.8,Credit Card
+ORD0174,CUST0066,2025-06-06,Hyderabad,Dominos,Chinese,4,292.12,36,3.9,UPI
+ORD0823,CUST0197,2025-06-06,Chennai,Burger King,Chinese,3,161.08,28,4.7,Debit Card
+ORD0199,CUST0198,2025-06-06,Mumbai,Dominos,Chinese,5,247.9,29,3.9,Wallet
+ORD0404,CUST0273,2025-06-07,Chennai,Subway,Pizza,2,326.38,38,3.4,Debit Card
+ORD0615,CUST0355,2025-06-07,Mumbai,Bawarchi,Pizza,1,531.33,41,4.1,Debit Card
+ORD0755,CUST0144,2025-06-07,Chennai,Pizza Hut,Biryani,2,182.33,59,4.6,UPI
+ORD0316,CUST0349,2025-06-07,Bengaluru,Burger King,Burger,2,392.79,26,4.6,Debit Card
+ORD0192,CUST0377,2025-06-08,Bengaluru,Mehfil,Chinese,5,238.69,36,4.8,Credit Card
+ORD0568,CUST0044,2025-06-08,Hyderabad,Pizza Hut,Desserts,3,348.19,35,4.3,Wallet
+ORD0673,CUST0007,2025-06-09,Chennai,Subway,Biryani,4,199.3,42,5.0,Credit Card
+ORD0753,CUST0374,2025-06-09,Bengaluru,Paradise,Chinese,3,330.53,25,3.5,Debit Card
+ORD0908,CUST0240,2025-06-09,Hyderabad,Burger King,North Indian,1,755.54,55,4.2,UPI
+ORD0096,CUST0217,2025-06-10,Mumbai,Pizza Hut,South Indian,2,419.96,34,3.7,Cash
+ORD0584,CUST0115,2025-06-10,Hyderabad,Paradise,Chinese,3,113.29,38,4.5,UPI
+ORD0289,CUST0385,2025-06-10,Pune,AB's,Pizza,3,251.57,25,3.4,UPI
+ORD0375,CUST0349,2025-06-10,Hyderabad,KFC,Pizza,4,400.5,47,3.9,Debit Card
+ORD0914,CUST0336,2025-06-10,Chennai,Subway,South Indian,4,224.74,27,3.7,Cash
+ORD0339,CUST0375,2025-06-11,Bengaluru,KFC,Desserts,4,441.2,23,3.7,UPI
+ORD0844,CUST0034,2025-06-11,Delhi,Mehfil,Chinese,1,274.45,42,4.4,Debit Card
+ORD0777,CUST0192,2025-06-12,Hyderabad,Subway,Desserts,3,716.22,35,3.5,Cash
+ORD0845,CUST0348,2025-06-12,Delhi,Mehfil,South Indian,1,404.9,36,4.3,UPI
+ORD0475,CUST0120,2025-06-13,Bengaluru,Subway,Chinese,4,446.53,33,4.8,Credit Card
+ORD0806,CUST0239,2025-06-13,Bengaluru,Behrouz Biryani,Chinese,2,437.97,49,3.8,Credit Card
+ORD0138,CUST0131,2025-06-14,Chennai,Mehfil,Biryani,5,293.41,20,4.3,UPI
+ORD0368,CUST0373,2025-06-14,Mumbai,KFC,North Indian,4,521.79,41,4.5,UPI
+ORD0440,CUST0125,2025-06-14,Delhi,Mehfil,Desserts,3,318.66,28,3.8,Debit Card
+ORD0927,CUST0155,2025-06-15,Hyderabad,Mehfil,South Indian,2,474.1,41,4.1,Debit Card
+ORD0330,CUST0304,2025-06-15,Delhi,Pizza Hut,Burger,5,201.72,33,3.3,UPI
+ORD0894,CUST0388,2025-06-15,Mumbai,KFC,Chinese,2,464.65,39,2.0,Credit Card
+ORD0879,CUST0338,2025-06-15,Mumbai,Dominos,Desserts,4,387.01,47,4.0,Wallet
+ORD0728,CUST0044,2025-06-17,Bengaluru,Dominos,Burger,5,350.12,23,5.0,Debit Card
+ORD0103,CUST0301,2025-06-17,Delhi,KFC,South Indian,5,158.98,33,3.6,Debit Card
+ORD0452,CUST0264,2025-06-17,Mumbai,Dominos,Chinese,1,281.85,58,3.8,Cash
+ORD0734,CUST0149,2025-06-18,Delhi,KFC,Pizza,1,455.01,25,4.0,UPI
+ORD0740,CUST0229,2025-06-19,Hyderabad,Subway,Desserts,4,473.19,26,3.7,Wallet
+ORD0691,CUST0327,2025-06-19,Chennai,Dominos,South Indian,1,624.82,18,4.5,UPI
+ORD0589,CUST0114,2025-06-19,Chennai,Bawarchi,Biryani,4,619.28,38,3.4,Credit Card
+ORD0236,CUST0130,2025-06-20,Mumbai,Subway,North Indian,2,393.97,36,3.2,Cash
+ORD0576,CUST0242,2025-06-20,Mumbai,KFC,Desserts,4,254.09,33,3.5,UPI
+ORD0515,CUST0220,2025-06-21,Pune,Burger King,South Indian,2,287.89,39,3.9,UPI
+ORD0101,CUST0157,2025-06-21,Mumbai,KFC,Biryani,5,528.17,17,3.7,UPI
+ORD0073,CUST0106,2025-06-22,Chennai,Mehfil,Desserts,1,274.36,42,3.7,UPI
+ORD0976,CUST0214,2025-06-22,Bengaluru,AB's,Biryani,4,210.71,25,4.2,Debit Card
+ORD0206,CUST0172,2025-06-22,Chennai,Paradise,Desserts,1,180.84,36,4.2,UPI
+ORD0457,CUST0103,2025-06-22,Hyderabad,Pizza Hut,Desserts,1,321.85,53,3.4,UPI
+ORD0862,CUST0313,2025-06-23,Hyderabad,Bawarchi,Pizza,3,304.25,32,3.8,UPI
+ORD0930,CUST0061,2025-06-23,Bengaluru,AB's,Desserts,3,296.97,27,4.3,UPI
+ORD0827,CUST0259,2025-06-24,Mumbai,AB's,Chinese,3,136.63,48,4.9,Credit Card
+ORD0803,CUST0065,2025-06-24,Chennai,Dominos,Pizza,3,173.15,49,4.3,UPI
+ORD0325,CUST0161,2025-06-24,Hyderabad,AB's,South Indian,1,297.72,36,4.0,Cash
+ORD0559,CUST0033,2025-06-25,Chennai,Behrouz Biryani,South Indian,1,399.37,37,4.1,Debit Card
+ORD0705,CUST0019,2025-06-25,Hyderabad,Subway,South Indian,4,254.5,46,4.0,UPI
+ORD0701,CUST0167,2025-06-25,Chennai,Subway,Burger,4,256.74,41,3.5,Wallet
+ORD0612,CUST0013,2025-06-26,Mumbai,Pizza Hut,Chinese,3,168.19,15,2.9,Cash
+ORD0300,CUST0208,2025-06-26,Delhi,Subway,South Indian,3,156.97,28,4.7,UPI
+ORD0290,CUST0304,2025-06-26,Bengaluru,KFC,Burger,5,165.5,40,4.2,UPI
+ORD0661,CUST0163,2025-06-26,Delhi,Mehfil,Desserts,5,360.81,37,3.1,Debit Card
+ORD0097,CUST0252,2025-06-27,Hyderabad,Behrouz Biryani,Burger,5,457.75,31,4.3,Credit Card
+ORD0947,CUST0078,2025-06-27,Chennai,Pizza Hut,Biryani,5,275.55,45,4.7,UPI
+ORD0343,CUST0038,2025-06-27,Hyderabad,Mehfil,Desserts,5,384.52,35,4.7,Credit Card
+ORD0667,CUST0239,2025-06-27,Hyderabad,Subway,South Indian,1,336.75,19,5.0,Debit Card
+ORD0154,CUST0352,2025-06-28,Mumbai,KFC,North Indian,4,427.62,42,4.5,Debit Card
+ORD0170,CUST0187,2025-06-28,Mumbai,Subway,Chinese,5,422.15,38,4.1,UPI
+ORD0282,CUST0252,2025-06-28,Delhi,Subway,Desserts,1,463.96,35,4.2,Debit Card
+ORD0903,CUST0053,2025-06-28,Delhi,Behrouz Biryani,Chinese,3,143.09,37,3.8,UPI
+ORD0286,CUST0060,2025-06-29,Chennai,Subway,Chinese,2,236.65,37,3.5,Wallet
+ORD0030,CUST0236,2025-06-29,Hyderabad,Subway,Biryani,3,260.05,44,3.8,Credit Card
+ORD0739,CUST0252,2025-06-30,Hyderabad,Dominos,Chinese,2,270.16,20,2.9,Wallet
+ORD0467,CUST0144,2025-06-30,Hyderabad,Paradise,North Indian,3,247.77,32,3.3,UPI
+ORD0866,CUST0207,2025-06-30,Delhi,KFC,North Indian,2,521.08,26,3.7,Credit Card
+ORD0369,CUST0006,2025-07-01,Hyderabad,Paradise,Pizza,4,86.66,54,4.4,UPI
+ORD0257,CUST0097,2025-07-01,Hyderabad,Dominos,Burger,3,569.95,30,4.2,Credit Card
+ORD0283,CUST0144,2025-07-01,Hyderabad,Pizza Hut,Burger,3,281.94,30,3.4,Credit Card
+ORD0577,CUST0035,2025-07-02,Bengaluru,Bawarchi,Biryani,5,631.4,39,4.8,UPI
+ORD0980,CUST0216,2025-07-02,Mumbai,Paradise,Desserts,2,163.66,43,4.2,Debit Card
+ORD0197,CUST0259,2025-07-03,Hyderabad,Bawarchi,Desserts,4,268.24,60,3.9,UPI
+ORD0604,CUST0152,2025-07-04,Chennai,Burger King,Desserts,5,165.49,40,3.0,UPI
+ORD0715,CUST0317,2025-07-05,Chennai,Behrouz Biryani,Pizza,3,244.38,44,5.0,Cash
+ORD0625,CUST0397,2025-07-06,Hyderabad,Mehfil,Chinese,2,307.69,47,4.1,UPI
+ORD0477,CUST0275,2025-07-06,Mumbai,Mehfil,Chinese,1,238.31,34,3.7,UPI
+ORD0744,CUST0020,2025-07-07,Chennai,Pizza Hut,Desserts,2,551.12,39,4.5,Wallet
+ORD0571,CUST0012,2025-07-07,Delhi,Pizza Hut,Desserts,5,397.93,22,4.7,Wallet
+ORD0382,CUST0191,2025-07-07,Hyderabad,KFC,Pizza,5,214.28,47,4.5,Debit Card
+ORD0962,CUST0061,2025-07-07,Bengaluru,AB's,Desserts,3,201.22,31,3.9,Debit Card
+ORD0774,CUST0357,2025-07-07,Hyderabad,Subway,Pizza,4,244.0,38,3.3,Credit Card
+ORD0305,CUST0161,2025-07-08,Hyderabad,Pizza Hut,Pizza,5,234.64,17,3.6,UPI
+ORD0458,CUST0196,2025-07-09,Hyderabad,KFC,North Indian,5,293.31,37,4.9,UPI
+ORD0742,CUST0227,2025-07-10,Delhi,Pizza Hut,Biryani,4,237.1,21,3.9,UPI
+ORD0793,CUST0010,2025-07-11,Mumbai,Subway,North Indian,5,412.49,36,3.9,UPI
+ORD0802,CUST0374,2025-07-11,Bengaluru,Mehfil,South Indian,4,154.62,42,4.7,Cash
+ORD0796,CUST0242,2025-07-12,Mumbai,Mehfil,Biryani,2,297.85,39,5.0,Wallet
+ORD0465,CUST0311,2025-07-12,Mumbai,KFC,Burger,2,404.07,36,4.6,Debit Card
+ORD0620,CUST0062,2025-07-12,Bengaluru,Paradise,North Indian,3,253.09,26,5.0,UPI
+ORD0926,CUST0195,2025-07-13,Mumbai,Pizza Hut,Biryani,5,451.85,58,4.4,UPI
+ORD0326,CUST0068,2025-07-13,Delhi,Paradise,South Indian,5,122.11,40,3.8,Credit Card
+ORD0069,CUST0388,2025-07-13,Hyderabad,Burger King,Burger,5,494.46,36,4.5,UPI
+ORD0389,CUST0281,2025-07-14,Bengaluru,AB's,Burger,4,333.3,36,3.5,UPI
+ORD0831,CUST0202,2025-07-14,Hyderabad,Bawarchi,Chinese,4,1133.88,24,3.6,Credit Card
+ORD0688,CUST0321,2025-07-14,Mumbai,Mehfil,Pizza,1,612.37,21,5.0,UPI
+ORD0788,CUST0082,2025-07-15,Bengaluru,Dominos,Desserts,3,289.51,39,4.0,Cash
+ORD0182,CUST0044,2025-07-15,Hyderabad,Dominos,Pizza,2,157.38,23,4.2,Cash
+ORD0386,CUST0323,2025-07-16,Delhi,Mehfil,North Indian,2,297.35,29,3.7,UPI
+ORD0040,CUST0364,2025-07-17,Bengaluru,KFC,Burger,3,309.09,33,3.3,Credit Card
+ORD0628,CUST0177,2025-07-17,Hyderabad,Subway,South Indian,4,311.2,55,3.7,Debit Card
+ORD0287,CUST0369,2025-07-17,Hyderabad,Paradise,Chinese,3,93.58,34,3.2,UPI
+ORD0167,CUST0013,2025-07-17,Mumbai,Pizza Hut,Chinese,4,390.59,41,3.0,Credit Card
+ORD0537,CUST0180,2025-07-17,Bengaluru,Bawarchi,Burger,3,198.51,22,5.0,Credit Card
+ORD0864,CUST0255,2025-07-18,Delhi,Mehfil,South Indian,3,120.43,42,3.7,Debit Card
+ORD0638,CUST0052,2025-07-18,Delhi,Bawarchi,Desserts,4,625.36,46,4.3,Wallet
+ORD0550,CUST0258,2025-07-18,Bengaluru,Burger King,North Indian,1,252.74,48,4.2,Credit Card
+ORD0538,CUST0223,2025-07-19,Chennai,Pizza Hut,Biryani,3,340.61,27,3.6,Wallet
+ORD0223,CUST0113,2025-07-19,Pune,Bawarchi,Pizza,3,209.08,23,3.4,UPI
+ORD0501,CUST0385,2025-07-20,Chennai,Dominos,Burger,2,497.21,38,4.2,Credit Card
+ORD0419,CUST0313,2025-07-20,Chennai,Dominos,Chinese,2,205.32,54,4.8,Debit Card
+ORD0498,CUST0089,2025-07-20,Hyderabad,Subway,Burger,5,247.88,43,4.1,Credit Card
+ORD0993,CUST0239,2025-07-21,Hyderabad,AB's,North Indian,3,651.24,29,5.0,UPI
+ORD0403,CUST0386,2025-07-21,Bengaluru,Dominos,Pizza,5,359.49,46,3.2,Cash
+ORD0002,CUST0349,2025-07-21,Mumbai,Mehfil,Pizza,2,166.4,36,3.7,Debit Card
+ORD0265,CUST0252,2025-07-21,Hyderabad,Bawarchi,North Indian,1,334.12,38,4.5,Wallet
+ORD0915,CUST0095,2025-07-21,Chennai,Pizza Hut,Desserts,4,218.05,42,4.7,Credit Card
+ORD0071,CUST0390,2025-07-22,Bengaluru,Paradise,South Indian,2,358.25,24,3.8,UPI
+ORD0944,CUST0346,2025-07-23,Bengaluru,Mehfil,Burger,3,130.67,33,3.8,UPI
+ORD0805,CUST0224,2025-07-23,Chennai,Burger King,Desserts,1,281.5,15,4.5,Debit Card
+ORD0886,CUST0335,2025-07-24,Mumbai,Behrouz Biryani,Desserts,5,348.44,42,3.6,Cash
+ORD0760,CUST0358,2025-07-25,Chennai,AB's,Desserts,2,197.32,32,3.9,Cash
+ORD0873,CUST0192,2025-07-25,Mumbai,Subway,North Indian,1,653.77,23,4.9,UPI
+ORD0997,CUST0371,2025-07-26,Hyderabad,Bawarchi,Chinese,1,395.26,31,4.9,Credit Card
+ORD0956,CUST0239,2025-07-27,Hyderabad,AB's,Biryani,2,225.03,36,3.7,Debit Card
+ORD0852,CUST0118,2025-07-27,Chennai,KFC,Pizza,1,490.82,32,3.8,Wallet
+ORD0887,CUST0030,2025-07-28,Bengaluru,Behrouz Biryani,North Indian,5,143.44,25,3.4,Credit Card
+ORD0412,CUST0247,2025-07-28,Hyderabad,Mehfil,Chinese,5,276.07,41,4.3,Debit Card
+ORD0410,CUST0039,2025-07-28,Hyderabad,Dominos,Chinese,4,317.11,29,4.2,Cash
+ORD0583,CUST0090,2025-07-29,Pune,Dominos,Pizza,5,383.76,52,3.2,Cash
+ORD0276,CUST0129,2025-07-29,Mumbai,Bawarchi,North Indian,1,329.16,48,4.0,UPI
+ORD0232,CUST0224,2025-07-29,Delhi,Burger King,Pizza,2,300.26,42,3.5,UPI
+ORD0799,CUST0005,2025-07-29,Pune,Dominos,Burger,5,325.76,50,4.2,Credit Card
+ORD0313,CUST0112,2025-07-30,Hyderabad,Pizza Hut,Pizza,4,246.89,30,3.8,Wallet
+ORD0985,CUST0187,2025-07-30,Pune,Dominos,Biryani,3,475.23,26,4.9,Debit Card
+ORD0080,CUST0202,2025-07-31,Chennai,KFC,Biryani,4,212.4,27,3.7,Wallet
+ORD0012,CUST0088,2025-07-31,Mumbai,Mehfil,Desserts,4,202.79,26,3.9,UPI
+ORD0137,CUST0101,2025-08-01,Pune,Dominos,Chinese,3,237.49,37,4.0,Wallet
+ORD0902,CUST0262,2025-08-02,Delhi,Mehfil,North Indian,3,175.61,33,3.3,Debit Card
+ORD0250,CUST0325,2025-08-02,Delhi,Dominos,Biryani,3,697.42,32,3.7,Debit Card
+ORD0881,CUST0335,2025-08-02,Hyderabad,Bawarchi,Burger,4,193.55,56,3.6,Credit Card
+ORD0407,CUST0299,2025-08-03,Pune,Burger King,Pizza,2,447.72,26,3.7,UPI
+ORD0312,CUST0227,2025-08-03,Bengaluru,Burger King,Burger,4,148.53,26,5.0,Credit Card
+ORD0428,CUST0143,2025-08-03,Bengaluru,KFC,North Indian,2,421.35,19,3.7,UPI
+ORD0562,CUST0268,2025-08-03,Hyderabad,AB's,Chinese,3,294.5,21,4.0,UPI
+ORD0660,CUST0133,2025-08-03,Hyderabad,KFC,Biryani,1,434.06,41,3.0,Credit Card
+ORD0536,CUST0290,2025-08-03,Chennai,Paradise,North Indian,4,171.96,40,3.4,UPI
+ORD0531,CUST0250,2025-08-04,Chennai,Dominos,Desserts,4,151.33,42,3.7,UPI
+ORD0196,CUST0233,2025-08-04,Mumbai,KFC,Chinese,3,217.11,22,3.3,Debit Card
+ORD0671,CUST0253,2025-08-04,Delhi,KFC,South Indian,4,228.16,56,4.3,Debit Card
+ORD0725,CUST0117,2025-08-04,Hyderabad,Dominos,Pizza,2,356.91,15,3.1,Credit Card
+ORD0898,CUST0273,2025-08-05,Hyderabad,AB's,Chinese,5,550.87,47,4.1,Wallet
+ORD0505,CUST0069,2025-08-05,Hyderabad,Paradise,Desserts,4,264.18,22,2.9,UPI
+ORD0652,CUST0039,2025-08-06,Hyderabad,Pizza Hut,Burger,1,519.96,44,3.7,Debit Card
+ORD0229,CUST0220,2025-08-06,Mumbai,Mehfil,North Indian,4,306.15,32,4.1,Debit Card
+ORD0792,CUST0303,2025-08-07,Chennai,Paradise,Chinese,2,226.36,36,4.4,UPI
+ORD0451,CUST0101,2025-08-07,Chennai,Paradise,Desserts,4,586.51,36,4.1,UPI
+ORD0061,CUST0092,2025-08-08,Hyderabad,Burger King,Burger,1,223.38,36,4.0,Credit Card
+ORD0977,CUST0014,2025-08-09,Bengaluru,Behrouz Biryani,North Indian,1,283.78,19,4.5,Credit Card
+ORD0785,CUST0035,2025-08-10,Mumbai,Pizza Hut,Burger,2,335.31,57,4.5,UPI
+ORD0329,CUST0277,2025-08-10,Bengaluru,Bawarchi,Desserts,5,295.3,15,4.1,Cash
+ORD0872,CUST0103,2025-08-10,Delhi,Pizza Hut,Desserts,4,820.49,30,3.5,UPI
+ORD0395,CUST0174,2025-08-10,Chennai,Bawarchi,Chinese,4,425.8,47,4.5,Debit Card
+ORD0058,CUST0053,2025-08-11,Mumbai,Pizza Hut,Pizza,3,430.52,31,4.8,Cash
+ORD0370,CUST0099,2025-08-11,Hyderabad,Burger King,Biryani,4,361.64,15,3.7,Wallet
+ORD0942,CUST0233,2025-08-11,Hyderabad,KFC,Biryani,1,672.59,28,2.8,Debit Card
+ORD0564,CUST0065,2025-08-11,Hyderabad,Mehfil,Burger,5,190.74,34,3.5,Wallet
+ORD0772,CUST0028,2025-08-11,Delhi,Bawarchi,Burger,4,292.03,39,4.4,Debit Card
+ORD0764,CUST0122,2025-08-12,Bengaluru,Paradise,Desserts,1,123.44,32,4.3,Debit Card
+ORD0711,CUST0220,2025-08-12,Hyderabad,Pizza Hut,North Indian,1,592.9,33,3.5,Debit Card
+ORD0310,CUST0340,2025-08-12,Bengaluru,Dominos,South Indian,3,396.2,45,4.6,UPI
+ORD0781,CUST0220,2025-08-12,Delhi,Paradise,Burger,2,238.29,28,4.2,UPI
+ORD0409,CUST0176,2025-08-12,Chennai,Subway,Pizza,2,539.93,24,3.7,Wallet
+ORD0162,CUST0237,2025-08-13,Bengaluru,Pizza Hut,Biryani,2,195.32,28,4.4,UPI
+ORD0081,CUST0270,2025-08-13,Hyderabad,Burger King,Biryani,4,1112.47,34,3.3,Debit Card
+ORD0919,CUST0388,2025-08-13,Pune,Dominos,South Indian,1,256.31,29,5.0,UPI
+ORD0650,CUST0144,2025-08-14,Hyderabad,Paradise,Biryani,1,169.19,33,4.9,Debit Card
+ORD0689,CUST0342,2025-08-14,Hyderabad,Burger King,Chinese,2,250.48,29,3.9,Credit Card
+ORD0636,CUST0223,2025-08-14,Bengaluru,Dominos,South Indian,3,259.1,38,3.5,UPI
+ORD0396,CUST0280,2025-08-14,Hyderabad,AB's,South Indian,3,234.16,45,3.3,Wallet
+ORD0696,CUST0070,2025-08-14,Hyderabad,Dominos,North Indian,2,1100.4,44,3.6,Credit Card
+ORD0816,CUST0177,2025-08-14,Bengaluru,Paradise,South Indian,5,191.97,15,3.6,Debit Card
+ORD0033,CUST0059,2025-08-14,Hyderabad,KFC,South Indian,1,202.53,41,2.9,UPI
+ORD0588,CUST0314,2025-08-15,Hyderabad,Burger King,South Indian,5,345.53,37,4.7,Wallet
+ORD0808,CUST0267,2025-08-15,Pune,Bawarchi,South Indian,5,229.97,31,3.4,Debit Card
+ORD0480,CUST0346,2025-08-15,Hyderabad,Paradise,South Indian,2,1029.56,37,3.7,UPI
+ORD0597,CUST0357,2025-08-15,Chennai,Behrouz Biryani,North Indian,5,203.45,24,3.6,Debit Card
+ORD0494,CUST0096,2025-08-15,Mumbai,Dominos,North Indian,5,245.6,32,3.4,Credit Card
+ORD0674,CUST0174,2025-08-15,Bengaluru,Behrouz Biryani,Pizza,1,390.12,42,3.6,Credit Card
+ORD0877,CUST0306,2025-08-16,Delhi,Pizza Hut,Burger,1,268.15,34,2.9,UPI
+ORD0020,CUST0258,2025-08-16,Hyderabad,KFC,Burger,4,636.65,35,3.6,UPI
+ORD0194,CUST0121,2025-08-16,Hyderabad,Paradise,Desserts,5,129.49,21,4.5,Debit Card
+ORD0132,CUST0172,2025-08-17,Bengaluru,Behrouz Biryani,Chinese,1,349.47,29,3.9,UPI
+ORD0513,CUST0185,2025-08-17,Delhi,Mehfil,Pizza,4,197.92,40,4.1,Wallet
+ORD0056,CUST0265,2025-08-17,Hyderabad,Behrouz Biryani,South Indian,1,371.85,43,4.9,Debit Card
+ORD0036,CUST0271,2025-08-17,Chennai,Subway,Chinese,2,372.8,33,3.9,UPI
+ORD0355,CUST0367,2025-08-17,Hyderabad,KFC,Biryani,4,331.4,35,3.2,Wallet
+ORD0005,CUST0072,2025-08-19,Bengaluru,Bawarchi,Pizza,2,331.15,31,3.9,Wallet
+ORD0176,CUST0045,2025-08-19,Delhi,Behrouz Biryani,Chinese,1,469.03,34,3.7,UPI
+ORD0479,CUST0058,2025-08-20,Hyderabad,Burger King,South Indian,1,410.83,49,4.2,UPI
+ORD0016,CUST0152,2025-08-21,Bengaluru,Subway,Pizza,1,231.51,24,2.6,Debit Card
+ORD0921,CUST0388,2025-08-21,Delhi,Dominos,North Indian,4,220.75,15,3.9,UPI
+ORD0780,CUST0212,2025-08-21,Chennai,AB's,Chinese,5,130.96,38,4.9,UPI
+ORD0769,CUST0186,2025-08-21,Hyderabad,Paradise,Biryani,3,663.62,42,3.6,Wallet
+ORD0388,CUST0018,2025-08-22,Mumbai,Mehfil,Chinese,5,474.22,33,4.3,Wallet
+ORD0747,CUST0305,2025-08-23,Pune,Paradise,Biryani,1,330.48,28,4.3,Wallet
+ORD0422,CUST0020,2025-08-23,Chennai,AB's,Chinese,1,118.28,23,3.5,Cash
+ORD0603,CUST0096,2025-08-24,Pune,Subway,Biryani,5,306.14,36,4.0,Cash
+ORD0833,CUST0145,2025-08-24,Hyderabad,Pizza Hut,Burger,5,435.26,32,3.2,UPI
+ORD0118,CUST0261,2025-08-24,Mumbai,Dominos,Desserts,5,329.87,32,4.4,UPI
+ORD0875,CUST0226,2025-08-24,Pune,Subway,Pizza,3,434.04,33,4.6,Credit Card
+ORD0606,CUST0190,2025-08-24,Hyderabad,KFC,Burger,3,220.96,15,4.4,UPI
+ORD0025,CUST0277,2025-08-24,Mumbai,Bawarchi,Biryani,1,266.56,18,3.9,UPI
+ORD0145,CUST0283,2025-08-25,Bengaluru,Paradise,Desserts,5,311.07,44,4.5,Wallet
+ORD0416,CUST0013,2025-08-25,Chennai,Pizza Hut,Burger,5,471.22,49,3.7,Debit Card
+ORD0455,CUST0108,2025-08-25,Mumbai,Burger King,North Indian,4,412.82,51,3.5,Credit Card
+ORD0722,CUST0191,2025-08-25,Chennai,Mehfil,Desserts,3,199.56,40,4.4,UPI
+ORD0974,CUST0127,2025-08-26,Hyderabad,AB's,Burger,5,291.22,51,4.3,Wallet
+ORD0607,CUST0224,2025-08-27,Bengaluru,AB's,Desserts,4,122.6,24,5.0,Wallet
+ORD0492,CUST0239,2025-08-27,Pune,Subway,Desserts,5,323.26,33,3.7,UPI
+ORD0354,CUST0284,2025-08-27,Hyderabad,Mehfil,South Indian,5,401.69,28,3.8,Wallet
+ORD0653,CUST0109,2025-08-29,Pune,Bawarchi,South Indian,4,323.89,42,4.2,Debit Card
+ORD0665,CUST0331,2025-08-29,Chennai,Subway,Chinese,1,259.91,56,3.8,UPI
+ORD0790,CUST0256,2025-08-30,Hyderabad,Mehfil,Burger,4,298.5,25,4.0,Debit Card
+ORD0916,CUST0374,2025-08-30,Chennai,Dominos,Biryani,4,406.13,39,3.6,Credit Card
+ORD0210,CUST0160,2025-08-31,Mumbai,Mehfil,Burger,3,121.35,43,3.2,UPI
+ORD0970,CUST0253,2025-08-31,Delhi,Bawarchi,Chinese,5,250.68,31,5.0,Cash
+ORD0053,CUST0316,2025-08-31,Bengaluru,AB's,Burger,4,244.64,21,3.6,UPI
+ORD0647,CUST0379,2025-08-31,Chennai,AB's,North Indian,5,210.99,31,3.9,Credit Card
+ORD0994,CUST0274,2025-08-31,Bengaluru,KFC,Burger,1,205.26,43,2.3,UPI
+ORD0495,CUST0126,2025-09-01,Hyderabad,Behrouz Biryani,Biryani,4,310.27,42,4.4,Debit Card
+ORD0271,CUST0308,2025-09-01,Chennai,Pizza Hut,Burger,4,376.57,38,4.3,UPI
+ORD0602,CUST0036,2025-09-02,Mumbai,Bawarchi,Pizza,4,604.51,50,4.7,UPI
+ORD0486,CUST0393,2025-09-03,Delhi,Dominos,Pizza,4,223.52,31,3.3,UPI
+ORD0420,CUST0036,2025-09-03,Delhi,KFC,North Indian,4,388.6,28,4.5,Credit Card
+ORD0592,CUST0217,2025-09-04,Mumbai,AB's,Chinese,3,359.65,37,4.1,UPI
+ORD0052,CUST0089,2025-09-04,Chennai,Mehfil,South Indian,4,159.62,55,4.6,UPI
+ORD0348,CUST0283,2025-09-04,Pune,Bawarchi,Pizza,5,226.4,35,4.0,UPI
+ORD0353,CUST0097,2025-09-06,Bengaluru,Burger King,Pizza,4,178.83,28,4.3,Cash
+ORD0750,CUST0001,2025-09-06,Delhi,Behrouz Biryani,North Indian,2,222.07,34,5.0,Credit Card
+ORD0490,CUST0122,2025-09-07,Mumbai,Bawarchi,Burger,1,202.88,29,4.3,Debit Card
+ORD0553,CUST0340,2025-09-07,Chennai,Bawarchi,South Indian,2,573.15,32,4.8,Debit Card
+ORD0807,CUST0177,2025-09-08,Chennai,Paradise,South Indian,5,354.67,27,3.9,UPI
+ORD0700,CUST0182,2025-09-08,Chennai,Paradise,Desserts,1,257.84,16,2.4,Debit Card
+ORD0591,CUST0376,2025-09-08,Chennai,Pizza Hut,South Indian,4,426.65,32,4.4,UPI
+ORD0281,CUST0263,2025-09-08,Chennai,Burger King,North Indian,1,428.67,39,4.5,UPI
+ORD0953,CUST0047,2025-09-08,Hyderabad,Dominos,Desserts,3,278.92,39,3.8,UPI
+ORD0181,CUST0108,2025-09-11,Bengaluru,Behrouz Biryani,Pizza,3,426.05,26,4.2,Debit Card
+ORD0218,CUST0295,2025-09-11,Delhi,Mehfil,Pizza,5,466.78,25,3.5,UPI
+ORD0350,CUST0226,2025-09-12,Chennai,Mehfil,North Indian,5,880.36,17,3.6,Credit Card
+ORD0394,CUST0360,2025-09-13,Delhi,Dominos,Chinese,2,182.44,45,4.7,Debit Card
+ORD0309,CUST0104,2025-09-14,Hyderabad,Bawarchi,Desserts,4,627.71,37,3.9,Debit Card
+ORD0841,CUST0260,2025-09-14,Hyderabad,Mehfil,North Indian,5,337.32,42,3.8,UPI
+ORD0323,CUST0208,2025-09-14,Delhi,AB's,South Indian,5,225.84,25,3.2,Credit Card
+ORD0252,CUST0098,2025-09-14,Hyderabad,Bawarchi,North Indian,4,534.62,25,3.6,Wallet
+ORD0759,CUST0272,2025-09-15,Delhi,Dominos,Biryani,1,321.31,35,3.6,UPI
+ORD0654,CUST0181,2025-09-16,Mumbai,Burger King,North Indian,4,363.5,36,4.0,Wallet
+ORD0095,CUST0280,2025-09-16,Bengaluru,Behrouz Biryani,Desserts,5,182.66,32,4.2,Cash
+ORD0640,CUST0367,2025-09-17,Pune,Behrouz Biryani,Chinese,4,509.49,28,4.4,UPI
+ORD0657,CUST0398,2025-09-18,Hyderabad,KFC,Desserts,2,303.06,18,4.4,Credit Card
+ORD0099,CUST0380,2025-09-18,Delhi,Bawarchi,South Indian,5,212.28,49,3.7,UPI
+ORD0201,CUST0318,2025-09-18,Chennai,Mehfil,Chinese,4,498.95,29,3.3,Cash
+ORD0392,CUST0058,2025-09-18,Bengaluru,Bawarchi,Burger,2,355.79,30,5.0,Debit Card
+ORD0695,CUST0292,2025-09-18,Hyderabad,Behrouz Biryani,Burger,5,428.92,33,5.0,Credit Card
+ORD0655,CUST0042,2025-09-19,Delhi,AB's,Pizza,3,720.13,36,4.5,Debit Card
+ORD0839,CUST0173,2025-09-19,Bengaluru,Burger King,Burger,4,318.5,38,4.9,Cash
+ORD0724,CUST0312,2025-09-19,Pune,Pizza Hut,Chinese,1,528.71,31,3.5,UPI
+ORD0939,CUST0326,2025-09-19,Bengaluru,Behrouz Biryani,Biryani,2,191.91,37,4.2,Credit Card
+ORD0374,CUST0280,2025-09-20,Delhi,AB's,North Indian,3,259.64,44,3.8,UPI
+ORD0533,CUST0246,2025-09-21,Mumbai,AB's,Burger,5,299.74,35,3.3,UPI
+ORD0333,CUST0135,2025-09-21,Pune,Subway,Burger,4,492.16,38,4.1,Credit Card
+ORD0945,CUST0046,2025-09-21,Delhi,KFC,Chinese,3,879.47,36,3.0,Cash
+ORD0360,CUST0035,2025-09-21,Chennai,Paradise,North Indian,5,266.33,26,3.9,UPI
+ORD0024,CUST0192,2025-09-21,Hyderabad,Burger King,Pizza,3,458.02,35,4.5,Credit Card
+ORD0111,CUST0063,2025-09-22,Delhi,Dominos,Desserts,4,576.85,37,3.8,Credit Card
+ORD0338,CUST0371,2025-09-23,Mumbai,Pizza Hut,South Indian,5,221.95,43,4.5,Credit Card
+ORD0608,CUST0037,2025-09-23,Chennai,Mehfil,South Indian,2,238.46,43,3.2,Credit Card
+ORD0548,CUST0336,2025-09-23,Delhi,Mehfil,Desserts,3,223.65,44,4.2,Credit Card
+ORD0130,CUST0293,2025-09-24,Mumbai,Bawarchi,North Indian,1,574.05,35,3.8,UPI
+ORD0901,CUST0034,2025-09-24,Mumbai,Subway,Pizza,3,167.05,43,4.4,Credit Card
+ORD0251,CUST0372,2025-09-24,Hyderabad,Mehfil,Burger,1,303.2,37,3.2,UPI
+ORD0472,CUST0158,2025-09-24,Hyderabad,AB's,Pizza,2,449.42,39,3.4,UPI
+ORD0682,CUST0005,2025-09-24,Hyderabad,AB's,Desserts,3,537.29,27,4.1,Debit Card
+ORD0454,CUST0060,2025-09-25,Hyderabad,Paradise,North Indian,2,620.29,40,4.2,UPI
+ORD0541,CUST0147,2025-09-25,Mumbai,KFC,Desserts,3,713.8,37,3.1,Credit Card
+ORD0735,CUST0080,2025-09-26,Hyderabad,AB's,Chinese,2,428.26,53,4.5,Debit Card
+ORD0675,CUST0141,2025-09-26,Bengaluru,Dominos,Chinese,3,206.9,33,3.7,UPI
+ORD0593,CUST0277,2025-09-26,Mumbai,KFC,Chinese,3,395.96,45,3.7,UPI
+ORD0801,CUST0289,2025-09-27,Mumbai,Paradise,Biryani,4,1201.94,20,3.6,Debit Card
+ORD0133,CUST0360,2025-09-27,Bengaluru,Paradise,Burger,2,325.38,24,3.8,Credit Card
+ORD0554,CUST0152,2025-09-27,Mumbai,Pizza Hut,Pizza,5,543.36,30,3.9,Cash
+ORD0851,CUST0162,2025-09-28,Mumbai,KFC,North Indian,1,184.94,46,4.2,UPI
+ORD0821,CUST0311,2025-09-28,Bengaluru,KFC,Burger,4,270.35,46,4.1,Credit Card
+ORD0605,CUST0151,2025-09-29,Chennai,Pizza Hut,Burger,3,273.61,37,3.7,Cash
+ORD0874,CUST0252,2025-09-30,Bengaluru,Subway,Biryani,4,424.75,23,4.6,Debit Card
+ORD0110,CUST0136,2025-09-30,Mumbai,Pizza Hut,North Indian,3,567.24,30,2.8,UPI
+ORD0004,CUST0107,2025-09-30,Bengaluru,Subway,Desserts,4,133.61,41,4.4,Wallet
+ORD0566,CUST0330,2025-09-30,Bengaluru,Subway,Pizza,3,157.49,32,4.2,UPI
+ORD0890,CUST0051,2025-10-01,Hyderabad,Pizza Hut,Biryani,4,426.67,33,5.0,UPI
+ORD0850,CUST0250,2025-10-01,Delhi,Paradise,Chinese,3,414.76,15,4.6,Credit Card
+ORD0595,CUST0164,2025-10-01,Bengaluru,Dominos,Desserts,5,233.59,31,4.3,Credit Card
+ORD0519,CUST0238,2025-10-02,Pune,Paradise,Pizza,3,450.08,24,5.0,Cash
+ORD0079,CUST0162,2025-10-02,Bengaluru,Pizza Hut,Pizza,3,324.33,28,3.9,Credit Card
+ORD0889,CUST0106,2025-10-04,Pune,Bawarchi,South Indian,1,374.97,37,4.0,Credit Card
+ORD0039,CUST0051,2025-10-04,Hyderabad,Pizza Hut,Pizza,5,307.22,36,3.3,UPI
+ORD0787,CUST0390,2025-10-05,Delhi,Dominos,Desserts,4,235.28,59,3.6,Wallet
+ORD0421,CUST0173,2025-10-05,Hyderabad,Mehfil,Biryani,1,278.92,46,4.8,UPI
+ORD0848,CUST0039,2025-10-07,Mumbai,Burger King,Biryani,1,267.06,30,3.8,UPI
+ORD0401,CUST0127,2025-10-07,Pune,Pizza Hut,Biryani,5,406.07,37,4.0,Credit Card
+ORD0417,CUST0316,2025-10-08,Hyderabad,Pizza Hut,Chinese,4,324.75,34,4.0,Debit Card
+ORD0847,CUST0072,2025-10-08,Pune,Dominos,Desserts,4,398.57,44,3.2,UPI
+ORD0469,CUST0370,2025-10-09,Mumbai,Behrouz Biryani,North Indian,2,609.43,48,4.4,Debit Card
+ORD0212,CUST0233,2025-10-09,Delhi,Mehfil,Pizza,5,639.84,47,3.7,Debit Card
+ORD0551,CUST0384,2025-10-09,Pune,Paradise,Burger,5,156.23,39,3.4,UPI
+ORD0031,CUST0345,2025-10-09,Delhi,Behrouz Biryani,Desserts,2,181.15,44,4.1,UPI
+ORD0214,CUST0113,2025-10-10,Hyderabad,Subway,Pizza,3,461.42,32,4.5,UPI
+ORD0706,CUST0039,2025-10-11,Mumbai,KFC,Pizza,1,267.71,30,3.9,Debit Card
+ORD0804,CUST0146,2025-10-12,Pune,Mehfil,Chinese,1,441.99,30,3.3,UPI
+ORD0822,CUST0006,2025-10-12,Delhi,Pizza Hut,North Indian,5,333.3,41,5.0,Debit Card
+ORD0381,CUST0116,2025-10-12,Bengaluru,Paradise,Chinese,2,137.55,36,3.7,UPI
+ORD0817,CUST0098,2025-10-12,Chennai,Burger King,North Indian,3,368.06,41,3.9,Credit Card
+ORD0291,CUST0254,2025-10-12,Mumbai,KFC,Pizza,5,317.0,35,4.8,Credit Card
+ORD0317,CUST0384,2025-10-12,Bengaluru,Bawarchi,Burger,2,429.65,28,4.6,UPI
+ORD0319,CUST0338,2025-10-13,Mumbai,Bawarchi,Chinese,3,328.27,31,4.2,Credit Card
+ORD0135,CUST0035,2025-10-13,Pune,KFC,Burger,5,253.06,41,4.0,Credit Card
+ORD0245,CUST0184,2025-10-14,Mumbai,Burger King,Biryani,4,225.89,29,2.9,Wallet
+ORD0449,CUST0271,2025-10-14,Hyderabad,Behrouz Biryani,Biryani,4,256.17,43,3.9,UPI
+ORD0981,CUST0386,2025-10-15,Mumbai,AB's,Burger,1,482.05,50,4.2,Wallet
+ORD0337,CUST0176,2025-10-15,Hyderabad,AB's,Biryani,2,133.2,62,4.3,Wallet
+ORD0342,CUST0158,2025-10-15,Pune,Paradise,North Indian,5,539.59,47,3.2,Wallet
+ORD0153,CUST0063,2025-10-15,Mumbai,Mehfil,Desserts,3,517.43,28,5.0,Credit Card
+ORD0365,CUST0220,2025-10-15,Mumbai,Subway,Desserts,5,827.92,31,4.5,UPI
+ORD0547,CUST0280,2025-10-15,Mumbai,Behrouz Biryani,North Indian,4,214.1,43,3.3,Credit Card
+ORD0825,CUST0133,2025-10-15,Mumbai,Mehfil,Chinese,5,369.02,42,4.3,Credit Card
+ORD0180,CUST0028,2025-10-16,Delhi,Mehfil,Chinese,4,207.13,38,4.6,UPI
+ORD0175,CUST0170,2025-10-16,Mumbai,AB's,Biryani,3,441.27,26,4.1,UPI
+ORD0920,CUST0360,2025-10-16,Mumbai,Mehfil,Desserts,3,297.32,34,4.4,UPI
+ORD0723,CUST0369,2025-10-16,Hyderabad,Mehfil,Desserts,3,257.32,35,4.5,Credit Card
+ORD0489,CUST0058,2025-10-16,Delhi,AB's,Burger,2,276.59,29,4.5,UPI
+ORD0037,CUST0190,2025-10-16,Bengaluru,Burger King,North Indian,3,482.52,39,3.7,Debit Card
+ORD0899,CUST0340,2025-10-16,Pune,Paradise,Desserts,2,302.23,44,3.3,UPI
+ORD0269,CUST0352,2025-10-18,Delhi,Bawarchi,Burger,5,499.06,52,3.4,UPI
+ORD0511,CUST0144,2025-10-18,Delhi,AB's,Desserts,1,393.81,50,3.6,Debit Card
+ORD0136,CUST0227,2025-10-18,Pune,Subway,Desserts,1,253.59,30,3.8,UPI
+ORD0361,CUST0192,2025-10-18,Bengaluru,AB's,Burger,4,103.11,32,5.0,UPI
+ORD0211,CUST0096,2025-10-19,Pune,Pizza Hut,Burger,2,336.56,61,3.2,Credit Card
+ORD0468,CUST0269,2025-10-19,Hyderabad,Subway,Desserts,1,265.89,47,3.6,UPI
+ORD0091,CUST0237,2025-10-20,Chennai,Burger King,Pizza,4,250.5,29,2.3,UPI
+ORD0429,CUST0092,2025-10-20,Chennai,Behrouz Biryani,Burger,2,232.82,50,3.3,Credit Card
+ORD0575,CUST0253,2025-10-20,Delhi,Paradise,North Indian,5,340.64,41,4.5,UPI
+ORD0393,CUST0323,2025-10-20,Hyderabad,KFC,Pizza,1,554.83,24,4.1,Debit Card
+ORD0618,CUST0273,2025-10-20,Pune,AB's,North Indian,3,281.55,50,4.4,Cash
+ORD0626,CUST0187,2025-10-20,Bengaluru,Mehfil,Pizza,3,141.14,27,3.9,Debit Card
+ORD0240,CUST0160,2025-10-20,Bengaluru,Dominos,Desserts,2,660.14,33,4.3,Wallet
+ORD0275,CUST0360,2025-10-21,Delhi,Burger King,Chinese,5,308.76,50,2.7,Cash
+ORD0191,CUST0385,2025-10-21,Mumbai,AB's,Burger,4,303.93,27,3.2,Credit Card
+ORD0478,CUST0092,2025-10-22,Bengaluru,AB's,Burger,2,158.35,43,4.3,UPI
+ORD0150,CUST0042,2025-10-22,Bengaluru,AB's,Chinese,5,443.72,41,3.8,Debit Card
+ORD0629,CUST0100,2025-10-22,Hyderabad,Behrouz Biryani,Burger,1,405.65,39,3.3,UPI
+ORD0763,CUST0008,2025-10-22,Pune,Pizza Hut,Desserts,3,165.78,24,4.6,UPI
+ORD0148,CUST0015,2025-10-23,Chennai,Burger King,Biryani,5,202.01,46,3.8,Cash
+ORD0124,CUST0328,2025-10-23,Hyderabad,Pizza Hut,Pizza,2,173.98,26,3.5,Credit Card
+ORD0473,CUST0147,2025-10-23,Hyderabad,KFC,Burger,4,167.77,55,4.6,UPI
+ORD0248,CUST0294,2025-10-23,Mumbai,AB's,Biryani,3,481.58,18,3.6,UPI
+ORD0502,CUST0272,2025-10-23,Mumbai,Bawarchi,Chinese,2,313.04,30,3.3,UPI
+ORD0249,CUST0280,2025-10-24,Mumbai,Paradise,Burger,5,303.44,30,3.6,UPI
+ORD0961,CUST0048,2025-10-24,Chennai,Dominos,North Indian,4,130.01,45,3.9,Debit Card
+ORD0213,CUST0180,2025-10-26,Hyderabad,KFC,Desserts,1,243.41,37,4.4,Debit Card
+ORD0008,CUST0103,2025-10-27,Hyderabad,Bawarchi,Desserts,4,153.76,17,4.5,UPI
+ORD0983,CUST0154,2025-10-27,Pune,Behrouz Biryani,South Indian,2,244.3,33,3.9,Credit Card
+ORD0074,CUST0260,2025-10-27,Delhi,Behrouz Biryani,Biryani,5,306.6,31,4.1,Cash
+ORD0897,CUST0330,2025-10-28,Hyderabad,Dominos,Biryani,4,396.42,28,3.9,Debit Card
+ORD0969,CUST0355,2025-10-28,Chennai,Pizza Hut,Burger,2,375.1,53,3.7,Wallet
+ORD0710,CUST0242,2025-10-28,Chennai,AB's,South Indian,4,322.25,33,3.5,Debit Card
+ORD0572,CUST0095,2025-10-28,Bengaluru,Dominos,Burger,1,143.94,44,3.9,Wallet
+ORD0227,CUST0002,2025-10-29,Mumbai,Burger King,Biryani,5,300.11,17,4.2,UPI
+ORD0631,CUST0233,2025-10-29,Bengaluru,Bawarchi,South Indian,4,307.95,33,2.5,Wallet
+ORD0599,CUST0227,2025-10-29,Hyderabad,Burger King,Chinese,4,523.24,28,3.9,UPI
+ORD0253,CUST0198,2025-10-29,Mumbai,Burger King,Burger,3,246.07,26,4.7,Debit Card
+ORD0367,CUST0046,2025-10-29,Mumbai,KFC,Chinese,5,499.83,37,4.4,Credit Card
+ORD0193,CUST0283,2025-10-30,Bengaluru,Bawarchi,Desserts,2,399.92,34,3.1,Wallet
+ORD0836,CUST0366,2025-10-30,Mumbai,KFC,Burger,5,585.78,33,4.1,UPI
+ORD0527,CUST0254,2025-10-30,Hyderabad,Behrouz Biryani,Biryani,5,505.84,29,4.4,UPI
+ORD0385,CUST0256,2025-10-30,Chennai,AB's,North Indian,5,164.37,33,4.9,UPI
+ORD0225,CUST0187,2025-10-30,Mumbai,Burger King,Desserts,5,258.55,27,4.9,UPI
+ORD0733,CUST0303,2025-10-31,Delhi,Bawarchi,Chinese,5,191.21,25,3.8,Credit Card
+ORD0522,CUST0218,2025-11-01,Chennai,Burger King,North Indian,5,187.15,55,4.7,Debit Card
+ORD0934,CUST0005,2025-11-01,Mumbai,Dominos,Burger,3,255.04,26,4.1,UPI
+ORD0115,CUST0163,2025-11-01,Mumbai,Dominos,North Indian,5,211.8,31,4.2,Debit Card
+ORD0622,CUST0368,2025-11-01,Bengaluru,Dominos,Chinese,2,320.41,30,3.2,Debit Card
+ORD0318,CUST0366,2025-11-01,Chennai,Subway,Chinese,3,144.73,33,4.1,UPI
+ORD1000,CUST0119,2025-11-01,Hyderabad,Paradise,Burger,5,280.91,61,4.8,UPI
+ORD0800,CUST0119,2025-11-02,Chennai,Bawarchi,North Indian,3,199.92,15,4.4,UPI
+ORD0982,CUST0365,2025-11-03,Bengaluru,AB's,Desserts,2,289.17,43,4.4,Credit Card
+ORD0466,CUST0308,2025-11-03,Hyderabad,AB's,Desserts,3,308.68,52,4.1,UPI
+ORD0858,CUST0236,2025-11-05,Bengaluru,KFC,North Indian,2,353.14,25,3.7,UPI
+ORD0456,CUST0005,2025-11-05,Hyderabad,Behrouz Biryani,Burger,2,234.88,45,4.8,UPI
+ORD0163,CUST0143,2025-11-05,Bengaluru,Mehfil,Desserts,4,132.12,40,3.1,UPI
+ORD0979,CUST0078,2025-11-05,Delhi,Burger King,Pizza,1,398.11,24,3.8,Debit Card
+ORD0263,CUST0259,2025-11-05,Hyderabad,Mehfil,Biryani,1,369.44,46,4.8,UPI
+ORD0910,CUST0111,2025-11-06,Delhi,Pizza Hut,North Indian,3,330.11,37,3.3,Debit Card
+ORD0646,CUST0025,2025-11-06,Chennai,AB's,Burger,5,488.27,26,3.4,UPI
+ORD0481,CUST0229,2025-11-06,Mumbai,Subway,Burger,4,319.15,40,4.1,Wallet
+ORD0463,CUST0047,2025-11-06,Bengaluru,Pizza Hut,Biryani,1,580.46,43,4.0,UPI
+ORD0050,CUST0274,2025-11-07,Hyderabad,Bawarchi,South Indian,2,398.14,36,4.3,Wallet
+ORD0526,CUST0289,2025-11-07,Hyderabad,Bawarchi,Burger,5,258.12,30,2.9,UPI
+ORD0587,CUST0196,2025-11-07,Mumbai,Dominos,Desserts,4,279.28,36,4.0,UPI
+ORD0371,CUST0380,2025-11-07,Pune,Paradise,Desserts,4,160.4,33,3.0,Wallet
+ORD0488,CUST0129,2025-11-08,Bengaluru,Mehfil,North Indian,3,235.31,27,4.0,Credit Card
+ORD0989,CUST0003,2025-11-08,Bengaluru,KFC,South Indian,3,198.95,28,4.2,UPI
+ORD0448,CUST0326,2025-11-09,Chennai,Behrouz Biryani,South Indian,2,236.46,42,3.8,Debit Card
+ORD0651,CUST0057,2025-11-09,Mumbai,Paradise,Burger,5,378.3,34,3.3,UPI
+ORD0266,CUST0346,2025-11-09,Pune,Burger King,Biryani,1,532.41,45,4.4,UPI
+ORD0347,CUST0264,2025-11-09,Mumbai,Dominos,Pizza,3,278.26,15,4.3,Cash
+ORD0258,CUST0201,2025-11-09,Delhi,Pizza Hut,Pizza,1,557.13,34,4.7,UPI
+ORD0749,CUST0143,2025-11-10,Pune,Behrouz Biryani,Pizza,2,232.61,15,4.7,UPI
+ORD0957,CUST0056,2025-11-10,Hyderabad,Dominos,Biryani,3,265.78,21,4.4,Credit Card
+ORD0561,CUST0101,2025-11-11,Pune,KFC,Biryani,4,181.15,29,3.8,Debit Card
+ORD0034,CUST0170,2025-11-11,Delhi,Paradise,South Indian,2,173.38,44,4.1,UPI
+ORD0235,CUST0126,2025-11-12,Hyderabad,Burger King,North Indian,5,196.3,36,4.5,UPI
+ORD0134,CUST0214,2025-11-12,Mumbai,KFC,North Indian,2,140.7,48,4.1,UPI
+ORD0704,CUST0346,2025-11-12,Mumbai,Dominos,Chinese,2,255.03,52,4.0,Wallet
+ORD0868,CUST0341,2025-11-12,Delhi,Subway,Chinese,3,162.8,24,5.0,Wallet
+ORD0936,CUST0170,2025-11-13,Chennai,Dominos,Biryani,5,169.09,43,4.2,Credit Card
+ORD0949,CUST0301,2025-11-14,Mumbai,Bawarchi,Pizza,2,638.32,27,3.8,UPI
+ORD0314,CUST0099,2025-11-14,Delhi,Dominos,North Indian,5,270.63,75,3.7,Debit Card
+ORD0046,CUST0135,2025-11-14,Hyderabad,AB's,Burger,1,185.61,38,5.0,UPI
+ORD0951,CUST0282,2025-11-14,Hyderabad,Paradise,Burger,5,321.33,20,3.4,Debit Card
+ORD0712,CUST0126,2025-11-14,Delhi,Pizza Hut,North Indian,2,309.37,42,4.7,UPI
+ORD0529,CUST0357,2025-11-14,Pune,Bawarchi,North Indian,1,357.56,26,3.5,Debit Card
+ORD0117,CUST0379,2025-11-14,Hyderabad,Pizza Hut,Chinese,5,366.0,27,4.4,Debit Card
+ORD0601,CUST0099,2025-11-14,Pune,Burger King,South Indian,4,511.51,43,3.3,UPI
+ORD0880,CUST0286,2025-11-15,Chennai,Burger King,Chinese,1,282.29,36,3.7,Cash
+ORD0107,CUST0009,2025-11-15,Delhi,KFC,Desserts,1,375.07,31,3.9,UPI
+ORD0260,CUST0187,2025-11-15,Bengaluru,Burger King,Biryani,4,97.82,52,4.5,Wallet
+ORD0782,CUST0240,2025-11-15,Bengaluru,Bawarchi,South Indian,1,202.54,34,4.2,UPI
+ORD0630,CUST0396,2025-11-15,Pune,Paradise,Chinese,2,296.3,24,4.4,Debit Card
+ORD0331,CUST0384,2025-11-15,Delhi,Pizza Hut,Burger,2,182.68,42,4.0,UPI
+ORD0032,CUST0049,2025-11-16,Chennai,KFC,Biryani,2,187.98,33,3.7,UPI
+ORD0891,CUST0081,2025-11-16,Delhi,Behrouz Biryani,North Indian,2,404.46,18,4.4,Cash
+ORD0089,CUST0213,2025-11-16,Chennai,Bawarchi,South Indian,2,212.99,34,4.6,Cash
+ORD0127,CUST0048,2025-11-16,Delhi,Mehfil,Biryani,4,251.41,34,3.9,UPI
+ORD0125,CUST0268,2025-11-16,Delhi,KFC,Pizza,4,272.67,38,4.5,UPI
+ORD0846,CUST0095,2025-11-16,Pune,Bawarchi,Biryani,5,278.16,52,3.9,Debit Card
+ORD0346,CUST0051,2025-11-17,Chennai,Dominos,Biryani,4,293.32,35,4.3,Credit Card
+ORD0106,CUST0327,2025-11-17,Pune,Behrouz Biryani,Pizza,2,293.25,33,3.4,Cash
+ORD0184,CUST0286,2025-11-18,Bengaluru,Subway,South Indian,5,206.56,41,4.4,Cash
+ORD0060,CUST0340,2025-11-18,Hyderabad,Paradise,Chinese,5,252.46,15,3.9,UPI
+ORD0349,CUST0027,2025-11-19,Hyderabad,Mehfil,North Indian,2,188.0,25,4.5,Wallet
+ORD0684,CUST0165,2025-11-19,Bengaluru,Behrouz Biryani,Pizza,4,378.38,41,3.0,Debit Card
+ORD0716,CUST0383,2025-11-19,Bengaluru,Burger King,Chinese,5,548.57,38,4.5,Credit Card
+ORD0204,CUST0307,2025-11-20,Chennai,Dominos,North Indian,3,283.23,28,3.8,UPI
+ORD0238,CUST0172,2025-11-20,Chennai,Mehfil,Biryani,3,273.05,43,3.7,Cash
+ORD0078,CUST0044,2025-11-20,Delhi,Paradise,Chinese,1,228.46,37,4.6,UPI
+ORD0791,CUST0197,2025-11-20,Chennai,Paradise,Biryani,1,429.91,49,4.5,Credit Card
+ORD0616,CUST0361,2025-11-20,Bengaluru,Mehfil,Chinese,4,401.07,31,3.6,UPI
+ORD0431,CUST0322,2025-11-22,Delhi,Pizza Hut,Desserts,4,504.87,38,4.1,UPI
+ORD0076,CUST0191,2025-11-22,Hyderabad,Mehfil,Burger,2,314.08,42,4.9,Debit Card
+ORD0778,CUST0145,2025-11-22,Delhi,Behrouz Biryani,South Indian,2,125.02,25,4.4,Cash
+ORD0308,CUST0113,2025-11-23,Mumbai,Bawarchi,Chinese,1,194.35,31,4.3,Credit Card
+ORD0560,CUST0179,2025-11-24,Hyderabad,AB's,Chinese,4,147.81,31,4.3,Debit Card
+ORD0129,CUST0216,2025-11-24,Chennai,Behrouz Biryani,North Indian,5,461.04,29,4.9,Debit Card
+ORD0946,CUST0034,2025-11-24,Bengaluru,Burger King,South Indian,3,995.6,27,3.8,Debit Card
+ORD0351,CUST0277,2025-11-24,Bengaluru,Paradise,Chinese,5,250.9,51,4.4,Wallet
+ORD0241,CUST0198,2025-11-24,Mumbai,AB's,Pizza,3,209.23,25,4.0,Wallet
+ORD0149,CUST0346,2025-11-24,Hyderabad,Pizza Hut,Desserts,3,362.91,44,3.4,UPI
+ORD0699,CUST0364,2025-11-24,Delhi,AB's,South Indian,1,413.43,20,3.2,UPI
+ORD0109,CUST0129,2025-11-25,Chennai,Subway,North Indian,3,489.56,21,2.5,Debit Card
+ORD0678,CUST0393,2025-11-25,Mumbai,Burger King,Chinese,5,256.85,51,3.7,Debit Card
+ORD0524,CUST0039,2025-11-26,Delhi,AB's,North Indian,4,191.58,19,3.9,Debit Card
+ORD0373,CUST0037,2025-11-26,Hyderabad,AB's,Burger,3,189.97,31,4.7,Cash
+ORD0219,CUST0386,2025-11-26,Bengaluru,Pizza Hut,Burger,5,286.7,31,3.2,Debit Card
+ORD0648,CUST0053,2025-11-26,Mumbai,KFC,Desserts,1,597.13,59,4.6,UPI
+ORD0188,CUST0231,2025-11-26,Chennai,Paradise,Biryani,2,322.06,34,3.7,UPI
+ORD0045,CUST0307,2025-11-27,Pune,Subway,Burger,4,132.16,44,4.2,Cash
+ORD0999,CUST0192,2025-11-28,Pune,Behrouz Biryani,Biryani,5,308.93,37,4.3,UPI
+ORD0690,CUST0145,2025-11-28,Chennai,Burger King,Pizza,1,227.21,38,3.9,UPI
+ORD0205,CUST0234,2025-11-28,Pune,Paradise,Biryani,3,314.83,42,3.4,UPI
+ORD0635,CUST0206,2025-11-29,Bengaluru,Bawarchi,Biryani,4,121.05,41,4.2,UPI
+ORD0094,CUST0053,2025-11-29,Hyderabad,Dominos,North Indian,5,284.53,29,4.8,UPI
+ORD0119,CUST0231,2025-11-30,Bengaluru,KFC,North Indian,4,246.0,24,3.8,Cash
+ORD0784,CUST0046,2025-12-01,Mumbai,AB's,Biryani,3,450.74,51,4.3,Cash
+ORD0555,CUST0396,2025-12-01,Mumbai,AB's,South Indian,5,366.89,48,4.0,Debit Card
+ORD0064,CUST0035,2025-12-01,Chennai,Burger King,North Indian,4,632.03,41,3.6,Credit Card
+ORD0070,CUST0002,2025-12-01,Hyderabad,Paradise,Chinese,2,213.87,54,4.4,UPI
+ORD0727,CUST0058,2025-12-02,Hyderabad,Mehfil,Desserts,4,212.64,45,4.5,Credit Card
+ORD0297,CUST0099,2025-12-03,Delhi,Pizza Hut,South Indian,2,329.21,40,4.8,UPI
+ORD0832,CUST0083,2025-12-03,Delhi,Burger King,Chinese,3,484.95,35,3.5,Credit Card
+ORD0496,CUST0118,2025-12-03,Bengaluru,Burger King,Burger,4,150.79,44,4.0,UPI
+ORD0668,CUST0076,2025-12-04,Chennai,Behrouz Biryani,Desserts,5,223.44,53,4.3,Debit Card
+ORD0892,CUST0133,2025-12-04,Delhi,KFC,Desserts,2,345.12,63,5.0,UPI
+ORD0140,CUST0005,2025-12-05,Hyderabad,Burger King,North Indian,1,191.74,46,4.0,UPI
+ORD0532,CUST0010,2025-12-05,Delhi,Dominos,Burger,2,199.39,39,4.1,Credit Card
+ORD0876,CUST0294,2025-12-06,Bengaluru,Mehfil,Pizza,3,452.71,17,3.9,Wallet
+ORD0610,CUST0369,2025-12-06,Hyderabad,Dominos,South Indian,3,223.74,43,3.2,UPI
+ORD0434,CUST0342,2025-12-07,Bengaluru,Pizza Hut,Desserts,2,394.55,28,3.6,Debit Card
+ORD0303,CUST0054,2025-12-08,Hyderabad,Dominos,North Indian,2,156.58,22,4.3,Credit Card
+ORD0399,CUST0342,2025-12-08,Pune,Pizza Hut,Burger,1,320.5,24,4.8,UPI
+ORD0446,CUST0180,2025-12-08,Mumbai,AB's,South Indian,2,174.21,28,4.8,UPI
+ORD0623,CUST0217,2025-12-10,Chennai,Dominos,Pizza,3,520.58,38,3.1,UPI
+ORD0883,CUST0308,2025-12-10,Hyderabad,AB's,Desserts,2,191.6,15,4.6,Cash
+ORD0288,CUST0002,2025-12-10,Chennai,Paradise,Biryani,3,376.57,31,3.9,UPI
+ORD0632,CUST0076,2025-12-10,Chennai,Dominos,North Indian,1,224.88,29,3.5,UPI
+ORD0775,CUST0041,2025-12-10,Chennai,Pizza Hut,North Indian,2,244.1,51,3.3,Debit Card
+ORD0738,CUST0203,2025-12-11,Pune,Pizza Hut,South Indian,3,267.95,19,4.4,Credit Card
+ORD0255,CUST0240,2025-12-12,Bengaluru,AB's,North Indian,3,605.81,35,4.9,UPI
+ORD0226,CUST0113,2025-12-12,Hyderabad,Mehfil,North Indian,2,268.15,29,4.6,UPI
+ORD0277,CUST0267,2025-12-13,Chennai,Subway,Burger,2,413.51,28,2.8,Debit Card
+ORD0721,CUST0190,2025-12-13,Pune,Dominos,Desserts,3,615.81,39,4.6,UPI
+ORD0948,CUST0218,2025-12-14,Hyderabad,Dominos,Burger,3,196.98,39,3.2,Wallet
+ORD0644,CUST0099,2025-12-15,Hyderabad,Subway,Burger,3,275.36,22,3.4,Debit Card
+ORD0344,CUST0230,2025-12-15,Delhi,AB's,Biryani,3,120.47,15,4.0,UPI
+ORD0128,CUST0062,2025-12-15,Pune,Mehfil,Biryani,1,377.97,36,2.9,Debit Card
+ORD0865,CUST0303,2025-12-15,Bengaluru,Pizza Hut,South Indian,1,174.53,41,4.0,Credit Card
+ORD0582,CUST0093,2025-12-15,Bengaluru,Burger King,Chinese,3,501.28,42,4.5,UPI
+ORD0713,CUST0058,2025-12-15,Delhi,KFC,South Indian,1,808.27,28,3.4,Credit Card
+ORD0047,CUST0021,2025-12-16,Delhi,KFC,South Indian,5,739.09,44,3.9,Cash
+ORD0044,CUST0131,2025-12-16,Bengaluru,Mehfil,Pizza,3,486.3,30,2.8,Debit Card
+ORD0789,CUST0371,2025-12-18,Hyderabad,KFC,South Indian,2,612.52,26,4.4,Credit Card
+ORD0988,CUST0007,2025-12-18,Hyderabad,Paradise,Chinese,5,479.7,43,3.5,Credit Card
+ORD0730,CUST0160,2025-12-19,Chennai,KFC,Chinese,3,211.55,29,3.8,Wallet
+ORD0998,CUST0015,2025-12-19,Bengaluru,Mehfil,Pizza,4,533.72,41,4.3,Cash
+ORD0917,CUST0400,2025-12-19,Bengaluru,AB's,South Indian,4,238.91,37,5.0,Credit Card
+ORD0156,CUST0241,2025-12-19,Chennai,KFC,North Indian,2,242.1,30,3.1,UPI
+ORD0189,CUST0190,2025-12-19,Bengaluru,Burger King,Pizza,1,410.3,47,4.5,UPI
+ORD0719,CUST0387,2025-12-20,Hyderabad,Pizza Hut,Pizza,2,298.33,46,3.3,UPI
+ORD0773,CUST0220,2025-12-20,Mumbai,Burger King,North Indian,5,132.44,41,3.5,Debit Card
+ORD0517,CUST0047,2025-12-20,Delhi,Dominos,Desserts,5,193.56,25,4.5,UPI
+ORD0398,CUST0288,2025-12-21,Bengaluru,Pizza Hut,South Indian,3,406.44,35,4.1,Debit Card
+ORD0741,CUST0164,2025-12-22,Chennai,Burger King,Biryani,4,131.75,30,2.8,UPI
+ORD0758,CUST0224,2025-12-22,Bengaluru,Dominos,South Indian,2,341.86,39,3.2,Wallet
+ORD0093,CUST0367,2025-12-22,Hyderabad,Mehfil,Burger,3,205.54,35,4.9,Cash
+ORD0975,CUST0056,2025-12-22,Bengaluru,Dominos,Burger,5,317.62,49,3.3,Cash
+ORD0237,CUST0053,2025-12-22,Mumbai,Subway,Pizza,4,525.55,37,3.3,Cash
+ORD0436,CUST0153,2025-12-22,Chennai,Dominos,Desserts,2,440.42,40,4.6,Credit Card
+ORD0680,CUST0122,2025-12-23,Chennai,Mehfil,Pizza,3,163.28,48,4.0,Credit Card
+ORD0837,CUST0001,2025-12-23,Mumbai,Burger King,South Indian,3,277.56,22,4.4,Credit Card
+ORD0418,CUST0391,2025-12-25,Chennai,Paradise,Burger,2,445.91,27,4.5,UPI
+ORD0928,CUST0093,2025-12-25,Chennai,Pizza Hut,Biryani,3,242.99,31,4.1,UPI
+ORD0609,CUST0268,2025-12-25,Hyderabad,Behrouz Biryani,Chinese,2,289.4,44,2.3,Debit Card
+ORD0335,CUST0128,2025-12-25,Hyderabad,Bawarchi,Chinese,4,132.31,32,4.3,Credit Card
+ORD0941,CUST0133,2025-12-25,Chennai,Behrouz Biryani,Chinese,1,89.87,52,4.2,UPI
+ORD0306,CUST0116,2025-12-26,Pune,Dominos,North Indian,3,483.4,32,4.3,Wallet
+ORD0935,CUST0092,2025-12-26,Pune,Bawarchi,Pizza,4,372.4,38,3.7,UPI
+ORD0220,CUST0387,2025-12-26,Hyderabad,Behrouz Biryani,North Indian,5,167.19,42,4.1,Wallet
+ORD0771,CUST0178,2025-12-26,Hyderabad,Burger King,Pizza,2,245.27,45,3.5,Debit Card
+ORD0990,CUST0111,2025-12-27,Hyderabad,Subway,Pizza,2,286.43,33,4.2,UPI
+ORD0131,CUST0099,2025-12-27,Delhi,Mehfil,Biryani,1,307.07,37,4.4,Debit Card
+ORD0299,CUST0304,2025-12-27,Chennai,Subway,South Indian,3,329.2,34,4.0,UPI
+ORD0445,CUST0305,2025-12-28,Mumbai,Burger King,South Indian,1,508.57,25,4.3,UPI
+ORD0963,CUST0337,2025-12-28,Delhi,Behrouz Biryani,Chinese,3,716.99,29,3.4,UPI
+ORD0228,CUST0130,2025-12-29,Chennai,AB's,North Indian,4,526.63,35,4.9,Wallet
+ORD0736,CUST0374,2025-12-29,Chennai,Mehfil,Burger,1,455.34,34,3.6,Credit Card
+ORD0464,CUST0355,2025-12-29,Pune,Subway,Chinese,4,209.58,38,3.7,Credit Card
+ORD0754,CUST0259,2025-12-29,Pune,Behrouz Biryani,North Indian,5,273.39,43,3.4,Debit Card
+ORD0400,CUST0151,2025-12-30,Mumbai,Burger King,Desserts,5,130.91,39,4.2,Debit Card
+ORD0578,CUST0215,2025-12-30,Bengaluru,Bawarchi,Burger,3,306.05,32,4.4,Credit Card
+ORD0280,CUST0099,2025-12-30,Hyderabad,Subway,Biryani,2,922.49,47,4.1,UPI
+ORD0497,CUST0048,2025-12-31,Delhi,AB's,South Indian,5,336.45,28,2.9,UPI
+ORD0544,CUST0325,2025-12-31,Chennai,Pizza Hut,Pizza,3,170.03,42,4.6,Wallet
+ORD0035,CUST0188,2025-12-31,Chennai,AB's,Biryani,4,663.23,38,5.0,Cash
+ORD0776,CUST0228,2025-12-31,Mumbai,Paradise,Biryani,3,320.22,31,5.0,Debit Card
+ORD0195,CUST0116,2025-12-31,Hyderabad,Mehfil,Desserts,4,450.04,21,4.9,Debit Card
